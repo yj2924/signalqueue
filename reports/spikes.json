@@ -1,0 +1,46 @@
+{
+  "as_of_week": "2025-12-01",
+  "n_themes": 92,
+  "n_weeks": 241,
+  "n_spikes": 631,
+  "spikes_last_4_weeks": 12,
+  "backtest": {
+    "theme_weeks_tested": 15847,
+    "alert_rate": 0.030037231021644475,
+    "detection_rate": {
+      "1.5x_baseline": 0.302,
+      "2x_baseline": 0.702,
+      "3x_baseline": 0.978
+    }
+  },
+  "threshold_sensitivity": [
+    {
+      "z_threshold": 2.5,
+      "alert_rate": 0.06417618476683284,
+      "1.5x_baseline": 0.498,
+      "2x_baseline": 0.84,
+      "3x_baseline": 0.996
+    },
+    {
+      "z_threshold": 3.0,
+      "alert_rate": 0.04291033003092068,
+      "1.5x_baseline": 0.394,
+      "2x_baseline": 0.768,
+      "3x_baseline": 0.992
+    },
+    {
+      "z_threshold": 3.5,
+      "alert_rate": 0.030037231021644475,
+      "1.5x_baseline": 0.302,
+      "2x_baseline": 0.702,
+      "3x_baseline": 0.978
+    },
+    {
+      "z_threshold": 4.0,
+      "alert_rate": 0.022906543825329716,
+      "1.5x_baseline": 0.208,
+      "2x_baseline": 0.618,
+      "3x_baseline": 0.954
+    }
+  ]
+}

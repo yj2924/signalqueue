@@ -1,0 +1,1646 @@
+[
+  {
+    "rank": 1,
+    "theme": "payments:02",
+    "name": "funds / transaction / unauthorized",
+    "terms": [
+      "funds",
+      "transaction",
+      "unauthorized",
+      "transactions",
+      "app",
+      "cash",
+      "fraud",
+      "investigation"
+    ],
+    "product_group": "payments",
+    "action": "investigate now",
+    "owner": "Risk & fraud operations",
+    "priority": 82.6,
+    "points": {
+      "volume": 21.3,
+      "growth": 23.9,
+      "severity": 27.0,
+      "response": 10.3
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 1158,
+    "growth_z_last4w": 4.91,
+    "growth_pct_last4w_vs_prev": 0.323,
+    "severity_share": 0.61,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.521,
+      "money_lost": 0.017,
+      "account_frozen": 0.155,
+      "home_or_wage_loss": 0.011
+    },
+    "untimely_share": 0.0371,
+    "no_relief_share": 0.913,
+    "n_companies": 137,
+    "top_companies": {
+      "Block, Inc.": 0.211,
+      "Paypal Holdings, Inc": 0.142,
+      "BANK OF AMERICA, NATIONAL ASSOCIATION": 0.053
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.0,
+    "templated": false,
+    "top_issues": {
+      "Fraud or scam": 0.245,
+      "Other transaction problem": 0.158,
+      "Unauthorized transactions or other transaction problem": 0.142
+    },
+    "top_sub_issues": {
+      "Card company isn't resolving a dispute about a purchase or transfer": 0.352,
+      "Charged for a purchase or transfer you did not make with the card": 0.238,
+      "Trouble using the card to spend money in a store or online": 0.114
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 69,
+      "2025-06-30": 89,
+      "2025-07-07": 105,
+      "2025-07-14": 82,
+      "2025-07-21": 117,
+      "2025-07-28": 118,
+      "2025-08-04": 101,
+      "2025-08-11": 95,
+      "2025-08-18": 103,
+      "2025-08-25": 100,
+      "2025-09-01": 83,
+      "2025-09-08": 91,
+      "2025-09-15": 73,
+      "2025-09-22": 102,
+      "2025-09-29": 84,
+      "2025-10-06": 91,
+      "2025-10-13": 85,
+      "2025-10-20": 79,
+      "2025-10-27": 85,
+      "2025-11-03": 98,
+      "2025-11-10": 100,
+      "2025-11-17": 139,
+      "2025-11-24": 121,
+      "2025-12-01": 101
+    },
+    "evidence": [
+      {
+        "complaint_id": 16063745,
+        "date_received": "2025-09-19",
+        "company": "Block, Inc.",
+        "issue": "Fraud or scam",
+        "similarity": 0.872,
+        "narrative": "Description of What Happened On Thursday, XX/XX/year>, I sent {$40.00} via Cash App. The recipient failed to deliver the promised goods/services, and I immediately attempted to resolve the issue directly. After realizing I had been scammed, I contacted Cash App support through the app on Thursday, XX/XX/year> to dispute the transaction. Cash App failed to provide a reasonable investigation or refund as required under Regulation XXXX ( XXXX XXXX Part XXXX ). Instead, I was informed that the dispute was closed in favor of the merchant with no clear explanation or supporting documentation. I ..."
+      },
+      {
+        "complaint_id": 16920791,
+        "date_received": "2025-10-30",
+        "company": "Paypal Holdings, Inc",
+        "issue": "Problem with a purchase or transfer",
+        "similarity": 0.845,
+        "narrative": "Subject : Formal Complaint PayPal , Inc . Violation of the Electronic Fund Transfer Act ( EFTA ) and Regulation E To : Consumer Financial Protection Bureau Attn : Office of Consumer Response XXXX. XXXXXXXX XXXX XXXX XXXX DC XXXX Via : www.consumerfinance.gov/complaint Complainant : Name : XXXX XXXX XXXX Phone : XXXX Email : XXXX Respondent : Entity : PayPal , Inc . Address : XXXXXXXX XXXX XXXX XXXX XXXX XXXXXXXX, CA XXXX Issuer : XXXX XXXX XXXX XXXX. ( PayPal Debit XXXX Issuer ) To Whom It May Concern : This letter constitutes a formal legal complaint against PayPal , Inc. for repeated and ..."
+      },
+      {
+        "complaint_id": 16115805,
+        "date_received": "2025-09-21",
+        "company": "Netspend Corporation",
+        "issue": "Unexpected or other fees",
+        "similarity": 0.825,
+        "narrative": "Subject : URGENT EMERGENCY Threatened Reversal of SSA Survivors Benefits for XXXX Children To : CTBP / DFPI Dear CTBP, I am writing to urgently request your immediate intervention regarding XXXXNetspendXXXX handling of my childrens Social Security survivors benefits . These benefits are federally protected under 42 U.S.C. 407, yet XXXX is threatening to reverse a provisional credit from an account that receives nothing except these benefits. This is not a routine consumer dispute. This is about funds for minor children protected by law being put at risk through mishandling and attempted ..."
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "theme": "bank_account:03",
+    "name": "funds / matter / access",
+    "terms": [
+      "funds",
+      "matter",
+      "access",
+      "unauthorized",
+      "explanation",
+      "resolution",
+      "dispute",
+      "cfpb"
+    ],
+    "product_group": "bank_account",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 79.6,
+    "points": {
+      "volume": 24.3,
+      "growth": 21.9,
+      "severity": 25.7,
+      "response": 7.7
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 1605,
+    "growth_z_last4w": 2.63,
+    "growth_pct_last4w_vs_prev": 0.15,
+    "severity_share": 0.587,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.454,
+      "money_lost": 0.016,
+      "account_frozen": 0.21,
+      "home_or_wage_loss": 0.022
+    },
+    "untimely_share": 0.0125,
+    "no_relief_share": 0.858,
+    "n_companies": 128,
+    "top_companies": {
+      "BANK OF AMERICA, NATIONAL ASSOCIATION": 0.133,
+      "JPMORGAN CHASE & CO.": 0.121,
+      "CAPITAL ONE FINANCIAL CORPORATION": 0.094
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.002,
+    "templated": false,
+    "top_issues": {
+      "Managing an account": 0.583,
+      "Closing an account": 0.174,
+      "Problem with a lender or other company charging your account": 0.136
+    },
+    "top_sub_issues": {
+      "Deposits and withdrawals": 0.232,
+      "Transaction was not authorized": 0.115,
+      "Company closed your account": 0.102
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 134,
+      "2025-06-30": 141,
+      "2025-07-07": 136,
+      "2025-07-14": 148,
+      "2025-07-21": 140,
+      "2025-07-28": 147,
+      "2025-08-04": 161,
+      "2025-08-11": 144,
+      "2025-08-18": 157,
+      "2025-08-25": 150,
+      "2025-09-01": 128,
+      "2025-09-08": 128,
+      "2025-09-15": 97,
+      "2025-09-22": 142,
+      "2025-09-29": 138,
+      "2025-10-06": 113,
+      "2025-10-13": 103,
+      "2025-10-20": 146,
+      "2025-10-27": 132,
+      "2025-11-03": 148,
+      "2025-11-10": 145,
+      "2025-11-17": 176,
+      "2025-11-24": 129,
+      "2025-12-01": 136
+    },
+    "evidence": [
+      {
+        "complaint_id": 16823562,
+        "date_received": "2025-10-27",
+        "company": "Credit Karma, LLC",
+        "issue": "Managing an account",
+        "similarity": 0.843,
+        "narrative": "I am filing this formal complaint against Credit Karma Money and XXXX XXXX, Member FDIC, for systematically denying me access to my own funds following identity theft, retaliatory account termination after I exercised my legal right to record a customer service call, and a pattern of conduct that has left me unable to pay for basic living expenses for nearly two weeks. The central issue in this complaint is Credit Karmas systematic denial of my access to roughly XXXXXXXX XXXX in legitimate funds that belong to me. Any legitimate investigation that I am confident the cfpb will put for will ..."
+      },
+      {
+        "complaint_id": 16860175,
+        "date_received": "2025-10-28",
+        "company": "Block, Inc.",
+        "issue": "Closing an account",
+        "similarity": 0.831,
+        "narrative": "I am submitting this formal complaint against Square Inc. ( Block , Inc. ) regarding the abrupt deactivation of my business account and the unlawful withholding of funds unrelated to a previously covered dispute. These actions have severely disrupted my small business operations in Texas. I am the owner of a stone countertop business and have maintained a Square account in good standing since early XXXX. On XX/XX/XXXX, a client initiated a fraudulent chargeback dispute. Square withdrew the disputed amount from my Square Checking account to cover the claim pending investigation. I promptly ..."
+      },
+      {
+        "complaint_id": 16296301,
+        "date_received": "2025-10-01",
+        "company": "JPMORGAN CHASE & CO.",
+        "issue": "Managing an account",
+        "similarity": 0.821,
+        "narrative": "This complaint concerns Chases mishandling of my deposited funds and its repeated failure to account for or release those funds in a timely manner. Rather than taking responsibility for its own errors, XXXX has attempted to shift blame onto me, causing significant financial and personal damages. XXXX asserts that my deposit and the account closure occurred on the same day, suggesting simultaneity. This is misleading and immaterial. On XX/XX/year>, my account was active at the time of deposit. XXXX accepted my {$13000.00} check and withdrew the funds. What followed was not a simple account ..."
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "theme": "vehicle_loan:02",
+    "name": "vehicle / contract / repossession",
+    "terms": [
+      "vehicle",
+      "contract",
+      "repossession",
+      "practices",
+      "dealership",
+      "failure",
+      "matter",
+      "including"
+    ],
+    "product_group": "vehicle_loan",
+    "action": "investigate now",
+    "owner": "Servicing & collections policy",
+    "priority": 78.3,
+    "points": {
+      "volume": 18.3,
+      "growth": 24.2,
+      "severity": 24.7,
+      "response": 11.2
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 856,
+    "growth_z_last4w": 5.49,
+    "growth_pct_last4w_vs_prev": 0.53,
+    "severity_share": 0.54,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.216,
+      "money_lost": 0.007,
+      "account_frozen": 0.022,
+      "home_or_wage_loss": 0.379
+    },
+    "untimely_share": 0.0245,
+    "no_relief_share": 0.942,
+    "n_companies": 132,
+    "top_companies": {
+      "SANTANDER HOLDINGS USA, INC.": 0.099,
+      "Westlake Services, LLC": 0.086,
+      "ALLY FINANCIAL INC.": 0.074
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.004,
+    "templated": false,
+    "top_issues": {
+      "Managing the loan or lease": 0.361,
+      "Repossession": 0.286,
+      "Getting a loan or lease": 0.162
+    },
+    "top_sub_issues": {
+      "Billing problem": 0.139,
+      "Problem with additional products or services purchased with the loan": 0.101,
+      "Account reinstatement or redemption after repossession": 0.068
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 79,
+      "2025-06-30": 80,
+      "2025-07-07": 67,
+      "2025-07-14": 90,
+      "2025-07-21": 91,
+      "2025-07-28": 65,
+      "2025-08-04": 73,
+      "2025-08-11": 68,
+      "2025-08-18": 49,
+      "2025-08-25": 58,
+      "2025-09-01": 68,
+      "2025-09-08": 50,
+      "2025-09-15": 56,
+      "2025-09-22": 64,
+      "2025-09-29": 49,
+      "2025-10-06": 53,
+      "2025-10-13": 68,
+      "2025-10-20": 59,
+      "2025-10-27": 75,
+      "2025-11-03": 61,
+      "2025-11-10": 74,
+      "2025-11-17": 121,
+      "2025-11-24": 77,
+      "2025-12-01": 99
+    },
+    "evidence": [
+      {
+        "complaint_id": 16060671,
+        "date_received": "2025-09-19",
+        "company": "Carvana Group, LLC",
+        "issue": "Managing the loan or lease",
+        "similarity": 0.847,
+        "narrative": "I am submitting this complaint regarding significant and ongoing issues with both Carvana and XXXX in connection with my purchase and financing of a XXXX XXXX XXXX on XX/XX/XXXX. At the time of purchase, Carvana did not provide me with the hard copy of my contract as required ; I received it five days later. XXXX, the loan servicer, failed to contact me as promised to explain my financing terms, and the contact information that was transferred over from Carvana was incorrect. Neither my name nor my phone number was correct in their system until I called and corrected it myself nearly a month ..."
+      },
+      {
+        "complaint_id": 16062124,
+        "date_received": "2025-09-19",
+        "company": "Bridgecrest Acceptance Corporation",
+        "issue": "Managing the loan or lease",
+        "similarity": 0.827,
+        "narrative": "I am submitting this complaint regarding significant and ongoing issues with both XXXX and Bridgecrest in connection with my purchase and financing of a XXXX XXXX XXXX on XX/XX/XXXX. At the time of purchase, XXXX did not provide me with the hard copy of my contract as required ; I received it five days later. Bridgecrest, the loan servicer, failed to contact me as promised to explain my financing terms, and the contact information that was transferred over from XXXX was incorrect. Neither my name nor my phone number was correct in their system until I called and corrected it myself nearly a ..."
+      },
+      {
+        "complaint_id": 17854489,
+        "date_received": "2025-12-02",
+        "company": "United PanAm Financial Corp.",
+        "issue": "Struggling to pay your loan",
+        "similarity": 0.817,
+        "narrative": "Below is a clear description and email that was sent to the involved parties regarding the lemon vehicle that was sold with internal engine or transmission or both problems. These mechanical problems were identified and reported to the dealership repair shop. XXXX XXXXXXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXX/XX/XXXX To XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXXXX CC : XXXX XXXX XXXX XXXX XXXX, XXXX ..."
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "theme": "bank_account:00",
+    "name": "claim / dispute / transactions",
+    "terms": [
+      "claim",
+      "dispute",
+      "transactions",
+      "charges",
+      "transaction",
+      "denied",
+      "fraud",
+      "debit"
+    ],
+    "product_group": "bank_account",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 74.7,
+    "points": {
+      "volume": 23.3,
+      "growth": 18.1,
+      "severity": 27.7,
+      "response": 5.7
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 1482,
+    "growth_z_last4w": 1.91,
+    "growth_pct_last4w_vs_prev": 0.18,
+    "severity_share": 0.652,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.623,
+      "money_lost": 0.047,
+      "account_frozen": 0.045,
+      "home_or_wage_loss": 0.006
+    },
+    "untimely_share": 0.0061,
+    "no_relief_share": 0.772,
+    "n_companies": 104,
+    "top_companies": {
+      "JPMORGAN CHASE & CO.": 0.144,
+      "BANK OF AMERICA, NATIONAL ASSOCIATION": 0.128,
+      "Chime Financial Inc": 0.084
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.0,
+    "templated": false,
+    "top_issues": {
+      "Managing an account": 0.555,
+      "Problem with a lender or other company charging your account": 0.364,
+      "Problem caused by your funds being low": 0.043
+    },
+    "top_sub_issues": {
+      "Problem using a debit or ATM card": 0.33,
+      "Transaction was not authorized": 0.321,
+      "Deposits and withdrawals": 0.093
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 123,
+      "2025-06-30": 134,
+      "2025-07-07": 122,
+      "2025-07-14": 149,
+      "2025-07-21": 137,
+      "2025-07-28": 148,
+      "2025-08-04": 133,
+      "2025-08-11": 132,
+      "2025-08-18": 136,
+      "2025-08-25": 125,
+      "2025-09-01": 120,
+      "2025-09-08": 131,
+      "2025-09-15": 104,
+      "2025-09-22": 131,
+      "2025-09-29": 114,
+      "2025-10-06": 95,
+      "2025-10-13": 117,
+      "2025-10-20": 118,
+      "2025-10-27": 126,
+      "2025-11-03": 127,
+      "2025-11-10": 141,
+      "2025-11-17": 132,
+      "2025-11-24": 129,
+      "2025-12-01": 148
+    },
+    "evidence": [
+      {
+        "complaint_id": 16005528,
+        "date_received": "2025-09-17",
+        "company": "SOFI TECHNOLOGIES, INC.",
+        "issue": "Managing an account",
+        "similarity": 0.785,
+        "narrative": "On or about XXXX my XXXX account was hacked, and most of my money was spent. Now I understand where the bank is coming from, as XXXX XXXX XXXX I tried to explain to them that the charges were not mine, as I had just gained access back into my account earlier that day. This all happened right after XXXX XXXX XXXX XXXX XXXX XXXX XXXX. I contacted SoFi support and told them all transactions, except in person debit card transaction after, XXXX I believe was the date, were unauthorized, as I hadnt even been able to login to any of the sites I play on. They messed up the entire dispute right off ..."
+      },
+      {
+        "complaint_id": 17904325,
+        "date_received": "2025-11-25",
+        "company": "JPMORGAN CHASE & CO.",
+        "issue": "Problem with a lender or other company charging your account",
+        "similarity": 0.775,
+        "narrative": "b'I am writing to file a complaint against Chase for failing to properly investigate unauthorized transactions on my checking account number XXXX and business account number XXXX.\\nOn XXXX I discovered approximately $ XXXX on checking account and $XXXX on business account in multiple unauthorized transactions from various online merchants and some other local merchants I had no business with . For example , transactions from the XXXX, XXXX XXXX , XXXX, XXXX, XXXX XXXX, XXXX, XXXX, XXXX, XXXX, XXXX , etc., \\ntransactions from some local businesses : XXXX XXXX located in XXXX , TX , XXXX XXXX ..."
+      },
+      {
+        "complaint_id": 18051756,
+        "date_received": "2025-12-02",
+        "company": "KEYCORP",
+        "issue": "Managing an account",
+        "similarity": 0.775,
+        "narrative": "On XX/XX/year> I called Key Bank immediately. The Regulation E investigation was to start on XX/XX/year> as I reported a crime of extortion, impersonation, duress, manipulation, and coercion. I explained I have proof. I made a claim for fraud. A fake headhunter and job manager approached me for a part time job. The website and job platform appeared legitimate. The manager promised a refund of funds used for task/commission. The fake manager froze the funds and used extortion tactics to get more funds. The person I spoke with at Key Bank her name was XXXX advised that they needed to wait for ..."
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "theme": "mortgage:07",
+    "name": "mortgage / servicing / foreclosure",
+    "terms": [
+      "mortgage",
+      "servicing",
+      "foreclosure",
+      "loss",
+      "written",
+      "servicer",
+      "failure",
+      "mitigation"
+    ],
+    "product_group": "mortgage",
+    "action": "roadmap candidate",
+    "owner": "Servicing & collections policy",
+    "priority": 73.9,
+    "points": {
+      "volume": 19.3,
+      "growth": 21.4,
+      "severity": 21.0,
+      "response": 12.2
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 909,
+    "growth_z_last4w": 2.56,
+    "growth_pct_last4w_vs_prev": 0.6,
+    "severity_share": 0.444,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.179,
+      "money_lost": 0.007,
+      "account_frozen": 0.018,
+      "home_or_wage_loss": 0.347
+    },
+    "untimely_share": 0.0209,
+    "no_relief_share": 0.965,
+    "n_companies": 171,
+    "top_companies": {
+      "Shellpoint Partners, LLC": 0.206,
+      "Ocwen Financial Corporation": 0.04,
+      "PENNYMAC LOAN SERVICES, LLC.": 0.039
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.0,
+    "templated": false,
+    "top_issues": {
+      "Trouble during payment process": 0.372,
+      "Struggling to pay mortgage": 0.348,
+      "Applying for a mortgage or refinancing an existing mortgage": 0.092
+    },
+    "top_sub_issues": {
+      "Trying to communicate with the company to fix an issue related to modification, forbearance, short sale, deed-in-lieu, bankruptcy, or foreclosure": 0.155,
+      "Trying to communicate with the company to fix an issue while managing or servicing your loan": 0.13,
+      "Payment process": 0.119
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 54,
+      "2025-06-30": 46,
+      "2025-07-07": 56,
+      "2025-07-14": 75,
+      "2025-07-21": 70,
+      "2025-07-28": 57,
+      "2025-08-04": 71,
+      "2025-08-11": 67,
+      "2025-08-18": 60,
+      "2025-08-25": 65,
+      "2025-09-01": 49,
+      "2025-09-08": 60,
+      "2025-09-15": 45,
+      "2025-09-22": 67,
+      "2025-09-29": 71,
+      "2025-10-06": 34,
+      "2025-10-13": 51,
+      "2025-10-20": 77,
+      "2025-10-27": 75,
+      "2025-11-03": 85,
+      "2025-11-10": 108,
+      "2025-11-17": 115,
+      "2025-11-24": 92,
+      "2025-12-01": 89
+    },
+    "evidence": [
+      {
+        "complaint_id": 17471474,
+        "date_received": "2025-11-24",
+        "company": "Shellpoint Partners, LLC",
+        "issue": "Struggling to pay mortgage",
+        "similarity": 0.848,
+        "narrative": "Please see attached rebuttal to complaint XXXX, outlining all the violations. Thank you for reviewing my complaint. I am submitting this rebuttal because Shellpoint 's response contains significant inaccuracies, omissions, and unresolved issues. Their response does not address the core problems, and the servicing errors remain ongoing. I respectfully request that CFPB re-open my complaint for further investigation. 1. SHELLPOINT 'S RESPONSE OMITS KEY FACTS AND FAILS TO ADDRESS DOCUMENTED ERRORS Several major issues remain unresolved : ( a ) Payments were rejected and returned after my loss ..."
+      },
+      {
+        "complaint_id": 16981006,
+        "date_received": "2025-11-03",
+        "company": "M&T BANK CORPORATION",
+        "issue": "Struggling to pay mortgage",
+        "similarity": 0.829,
+        "narrative": "Rebuttal to M & T Banks Response Mishandled Deferment, Improper Handling of Foreclosure Referral, and Unresolved Errors Dear CFPB, I am submitting this rebuttal regarding M & T Banks response ( dated XX/XX/year> ) to my complaint filed on XX/XX/year>. The companys response contains factual inaccuracies and fails to address significant servicing errors that I documented in my initial complaint and Notice of Error. XXXX. M & T Bank Received My Deferment Acceptance on XX/XX/XXXX XXXX M & T Bank representatives, on recorded lines, confirmed that M & T received my signed deferment acceptance on ..."
+      },
+      {
+        "complaint_id": 16974791,
+        "date_received": "2025-11-02",
+        "company": "LoanCare, LLC",
+        "issue": "Struggling to pay mortgage",
+        "similarity": 0.829,
+        "narrative": "b'To Whom It May Concern,\\n\\nFollowing the filing of my second complaint, LoanCare has blocked access to online payments without explanation (see attached screenshot dated XXXX XXXX). This may be due to the XXXX XXXX foreclosure notice, or it may reflect retaliatory behavior in response to my CFPB filings. Either way, I am now unable to make voluntary payments should my situation change despite being in a confirmed forbearance plan from XXXX XXXX through XXXX XXXX0, which LoanCare has already acknowledged. My account is current, and there is no delinquency that would justify this restriction. ..."
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "theme": "credit_reporting:03",
+    "name": "code / violation / banking",
+    "terms": [
+      "code",
+      "violation",
+      "banking",
+      "usc",
+      "consent",
+      "written",
+      "fair",
+      "act"
+    ],
+    "product_group": "credit_reporting",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 72.9,
+    "points": {
+      "volume": 29.3,
+      "growth": 18.9,
+      "severity": 22.7,
+      "response": 2.0
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 13042,
+    "growth_z_last4w": 2.04,
+    "growth_pct_last4w_vs_prev": 0.146,
+    "severity_share": 0.472,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.472,
+      "money_lost": 0.0,
+      "account_frozen": 0.0,
+      "home_or_wage_loss": 0.0
+    },
+    "untimely_share": 0.001,
+    "no_relief_share": 0.673,
+    "n_companies": 104,
+    "top_companies": {
+      "TRANSUNION INTERMEDIATE HOLDINGS, INC.": 0.371,
+      "EQUIFAX, INC.": 0.346,
+      "Experian Information Solutions Inc.": 0.248
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.856,
+    "templated": true,
+    "top_issues": {
+      "Incorrect information on your report": 0.518,
+      "Improper use of your report": 0.411,
+      "Problem with a company's investigation into an existing problem": 0.071
+    },
+    "top_sub_issues": {
+      "Information belongs to someone else": 0.436,
+      "Reporting company used your report improperly": 0.404,
+      "Their investigation did not fix an error on your report": 0.04
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 1671,
+      "2025-06-30": 1713,
+      "2025-07-07": 1487,
+      "2025-07-14": 1324,
+      "2025-07-21": 1572,
+      "2025-07-28": 1406,
+      "2025-08-04": 2002,
+      "2025-08-11": 2233,
+      "2025-08-18": 1209,
+      "2025-08-25": 1125,
+      "2025-09-01": 1186,
+      "2025-09-08": 1038,
+      "2025-09-15": 767,
+      "2025-09-22": 1187,
+      "2025-09-29": 1193,
+      "2025-10-06": 731,
+      "2025-10-13": 1106,
+      "2025-10-20": 1091,
+      "2025-10-27": 1082,
+      "2025-11-03": 1133,
+      "2025-11-10": 1149,
+      "2025-11-17": 1273,
+      "2025-11-24": 1138,
+      "2025-12-01": 1192
+    },
+    "evidence": [
+      {
+        "complaint_id": 16844770,
+        "date_received": "2025-10-27",
+        "company": "EQUIFAX, INC.",
+        "issue": "Improper use of your report",
+        "similarity": 0.84,
+        "narrative": "According to 15 U.S. Code 1681 ( 4 ), you must respect a consumer 's right to privacy and fairness, which your agency is in direct violation of under the FCRA. additionally 15 U.S. Code 1681 ( 2 ) ( A ) i clearly shows that it is ilegal to report transactions or experiences between the consumer and the person making the report, and late payments are experiences between me and your agency. To make matters worse, you can not provide any account as late according to 15 U.S. Code 16668 unless the information of 15 U.S. Code 1637 is delivered 21 days before my creditor 's payment due date, which ..."
+      },
+      {
+        "complaint_id": 16796270,
+        "date_received": "2025-10-24",
+        "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+        "issue": "Improper use of your report",
+        "similarity": 0.821,
+        "narrative": "After seeing my credit report, I have seen that accounts are showing up with late payments that are being reported illegal. According to 15 U.S. Code 1681 ( 4 ), you must respect a consumer 's right to privacy and fairness, which your agency is in direct violation of under the FCRA. additionally 15 U.S. Code 1681 ( 2 ) ( A ) i clearly shows that it is ilegal to report transactions or experiences between the consumer and the person making the report, and late payments are experiences between me and your agency. To make matters worse, you can not provide any account as late according to 15 U.S. ..."
+      },
+      {
+        "complaint_id": 16796325,
+        "date_received": "2025-10-24",
+        "company": "Experian Information Solutions Inc.",
+        "issue": "Improper use of your report",
+        "similarity": 0.821,
+        "narrative": "After seeing my credit report, I have seen that accounts are showing up with late payments that are being reported illegal. According to 15 U.S. Code 1681 ( 4 ), you must respect a consumer 's right to privacy and fairness, which your agency is in direct violation of under the FCRA. additionally 15 U.S. Code 1681 ( 2 ) ( A ) i clearly shows that it is ilegal to report transactions or experiences between the consumer and the person making the report, and late payments are experiences between me and your agency. To make matters worse, you can not provide any account as late according to 15 U.S. ..."
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "theme": "credit_reporting:06",
+    "name": "balance / owed / original",
+    "terms": [
+      "balance",
+      "opened balance",
+      "balance balance",
+      "owed",
+      "balance owed",
+      "balance number",
+      "original",
+      "creditor"
+    ],
+    "product_group": "credit_reporting",
+    "action": "investigate now",
+    "owner": "Risk & fraud operations",
+    "priority": 70.5,
+    "points": {
+      "volume": 28.3,
+      "growth": 25.0,
+      "severity": 15.7,
+      "response": 1.5
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 9447,
+    "growth_z_last4w": 9.49,
+    "growth_pct_last4w_vs_prev": 1.34,
+    "severity_share": 0.302,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.279,
+      "money_lost": 0.0,
+      "account_frozen": 0.016,
+      "home_or_wage_loss": 0.01
+    },
+    "untimely_share": 0.0019,
+    "no_relief_share": 0.61,
+    "n_companies": 203,
+    "top_companies": {
+      "EQUIFAX, INC.": 0.335,
+      "TRANSUNION INTERMEDIATE HOLDINGS, INC.": 0.301,
+      "Experian Information Solutions Inc.": 0.294
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.16,
+    "templated": false,
+    "top_issues": {
+      "Incorrect information on your report": 0.766,
+      "Improper use of your report": 0.132,
+      "Problem with a company's investigation into an existing problem": 0.098
+    },
+    "top_sub_issues": {
+      "Information belongs to someone else": 0.642,
+      "Reporting company used your report improperly": 0.127,
+      "Account information incorrect": 0.08
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 851,
+      "2025-06-30": 784,
+      "2025-07-07": 940,
+      "2025-07-14": 1205,
+      "2025-07-21": 1299,
+      "2025-07-28": 1300,
+      "2025-08-04": 1325,
+      "2025-08-11": 948,
+      "2025-08-18": 550,
+      "2025-08-25": 550,
+      "2025-09-01": 543,
+      "2025-09-08": 490,
+      "2025-09-15": 418,
+      "2025-09-22": 455,
+      "2025-09-29": 474,
+      "2025-10-06": 334,
+      "2025-10-13": 467,
+      "2025-10-20": 460,
+      "2025-10-27": 600,
+      "2025-11-03": 1145,
+      "2025-11-10": 1359,
+      "2025-11-17": 1345,
+      "2025-11-24": 1361,
+      "2025-12-01": 1029
+    },
+    "evidence": [
+      {
+        "complaint_id": 17654538,
+        "date_received": "2025-12-02",
+        "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+        "issue": "Improper use of your report",
+        "similarity": 0.898,
+        "narrative": "Dear Sir/Madam, I am writing to dispute certain entries on my credit report. I believe the information is inaccurate and may involve violations of the Fair Credit Reporting Act ( FCRA ) or data breaches. I request that these accounts be investigated, corrected, or removed as appropriate. Please find the details of the disputed accounts below : XXXX. XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX Original Creditor : Self Financial Account Type : Revolving Status : Positive Balance : {$0.00} Date Opened : [ Date ] Dispute ..."
+      },
+      {
+        "complaint_id": 16036532,
+        "date_received": "2025-09-18",
+        "company": "EQUIFAX, INC.",
+        "issue": "Incorrect information on your report",
+        "similarity": 0.887,
+        "narrative": "I am submitting this follow-up complaint because inaccurate and disputed information continues to appear on my credit file despite prior disputes. The credit reporting agencies and furnishers have failed to correct or remove the following errors : Inaccurate Names XXXX XXXX XXXX XXXX XXXX These names are not accurate and should not be associated with my file.Inaccurate Addresses XXXXXXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXThese ..."
+      },
+      {
+        "complaint_id": 17649685,
+        "date_received": "2025-12-02",
+        "company": "Experian Information Solutions Inc.",
+        "issue": "Improper use of your report",
+        "similarity": 0.886,
+        "narrative": "XXXX XXXX XXXX XXXX XXXX XXXX XXXX Account Information Address XXXX XXXX XXXX XXXX XXXX XXXX, XXXX XXXXXXXX Phone ( XXXX ) XXXX Date Opened XX/XX/XXXX Responsibility Individual Account Account Type Revolving Account Loan Type CREDIT CARD Balance {$750.00} Date Updated XX/XX/XXXX Last Payment Made XX/XX/XXXX Pay Status >Charge-off< Terms Paid Monthly Date Closed XX/XX/XXXX XXXX XXXX XXXXXXXX XXXX XXXX XXXX XXXX Account Information Address XXXX XXXX XXXX, XXXX XXXX XXXXXXXX XXXX XXXXXXXX XXXX ( XXXX ) XXXX Date Opened XX/XX/XXXX Responsibility Individual Account Account Type Open Account Loan ..."
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "theme": "credit_reporting:00",
+    "name": "identity / theft / fraudulent",
+    "terms": [
+      "identity",
+      "theft",
+      "identity theft",
+      "fraudulent",
+      "victim",
+      "block",
+      "victim identity",
+      "items"
+    ],
+    "product_group": "credit_reporting",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 70.4,
+    "points": {
+      "volume": 28.7,
+      "growth": 11.1,
+      "severity": 29.7,
+      "response": 1.0
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 10947,
+    "growth_z_last4w": 1.22,
+    "growth_pct_last4w_vs_prev": 0.234,
+    "severity_share": 0.966,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.965,
+      "money_lost": 0.002,
+      "account_frozen": 0.026,
+      "home_or_wage_loss": 0.002
+    },
+    "untimely_share": 0.0011,
+    "no_relief_share": 0.59,
+    "n_companies": 171,
+    "top_companies": {
+      "EQUIFAX, INC.": 0.328,
+      "TRANSUNION INTERMEDIATE HOLDINGS, INC.": 0.305,
+      "Experian Information Solutions Inc.": 0.272
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.636,
+    "templated": true,
+    "top_issues": {
+      "Incorrect information on your report": 0.649,
+      "Improper use of your report": 0.175,
+      "Problem with a company's investigation into an existing problem": 0.16
+    },
+    "top_sub_issues": {
+      "Information belongs to someone else": 0.559,
+      "Reporting company used your report improperly": 0.13,
+      "Their investigation did not fix an error on your report": 0.071
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 2334,
+      "2025-06-30": 1999,
+      "2025-07-07": 2399,
+      "2025-07-14": 3048,
+      "2025-07-21": 2778,
+      "2025-07-28": 2902,
+      "2025-08-04": 2630,
+      "2025-08-11": 2045,
+      "2025-08-18": 1302,
+      "2025-08-25": 1152,
+      "2025-09-01": 1113,
+      "2025-09-08": 1112,
+      "2025-09-15": 990,
+      "2025-09-22": 1177,
+      "2025-09-29": 903,
+      "2025-10-06": 699,
+      "2025-10-13": 841,
+      "2025-10-20": 665,
+      "2025-10-27": 784,
+      "2025-11-03": 711,
+      "2025-11-10": 1015,
+      "2025-11-17": 1246,
+      "2025-11-24": 976,
+      "2025-12-01": 940
+    },
+    "evidence": [
+      {
+        "complaint_id": 17082502,
+        "date_received": "2025-11-06",
+        "company": "EQUIFAX, INC.",
+        "issue": "Incorrect information on your report",
+        "similarity": 0.893,
+        "narrative": "I am a victim of identity theft. Multiple credit accounts were fraudulently opened in my name while I was a XXXX XXXX XXXX XXXX The following accounts were never authorized or used by me : XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX My credit file also contains false personal identifiers : names XXXX XXXX, XXXX XXXX, and XXXX XXXX ; and multiple addresses in XXXX XXXX, XXXX, XXXXXXXX XXXX XXXX XXXX XXXX that are not mine. I have attached my SSN card, birth ..."
+      },
+      {
+        "complaint_id": 17082894,
+        "date_received": "2025-11-06",
+        "company": "Experian Information Solutions Inc.",
+        "issue": "Incorrect information on your report",
+        "similarity": 0.893,
+        "narrative": "I am a victim of identity theft. Multiple credit accounts were fraudulently opened in my name while I was a XXXX XXXX XXXX XXXX The following accounts were never authorized or used by me : XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX My credit file also contains false personal identifiers : names XXXX XXXX, XXXX XXXX, and XXXX XXXX ; and multiple addresses in XXXX XXXX, XXXX, XXXXXXXX XXXX XXXX XXXX XXXX that are not mine. I have attached my SSN card, birth ..."
+      },
+      {
+        "complaint_id": 17387486,
+        "date_received": "2025-11-20",
+        "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+        "issue": "Problem with a company's investigation into an existing problem",
+        "similarity": 0.89,
+        "narrative": "I am filing this complaint against TransUnion regarding their handling of my identity theft and their refusal to honor my rights under the Fair Credit Reporting Act ( FCRA ), including section 605B. I am a victim of identity theft. Fraudulent credit inquiries and accounts were placed on my credit reports without my authorization. In response, I filed an official Identity Theft Report with the Federal Trade Commission through XXXX. My FTC Identity Theft Report number is XXXX. I then sent TransUnion a dispute and fraud block request, along with a copy of my FTC Identity Theft Report, requesting ..."
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "theme": "credit_card:01",
+    "name": "charges / fraud / fraudulent",
+    "terms": [
+      "charges",
+      "fraud",
+      "fraudulent",
+      "transactions",
+      "charge",
+      "claim",
+      "fraudulent charges",
+      "unauthorized"
+    ],
+    "product_group": "credit_card",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 70.3,
+    "points": {
+      "volume": 17.7,
+      "growth": 22.5,
+      "severity": 28.3,
+      "response": 1.8
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 834,
+    "growth_z_last4w": 2.72,
+    "growth_pct_last4w_vs_prev": 0.124,
+    "severity_share": 0.868,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.856,
+      "money_lost": 0.029,
+      "account_frozen": 0.078,
+      "home_or_wage_loss": 0.002
+    },
+    "untimely_share": 0.0024,
+    "no_relief_share": 0.645,
+    "n_companies": 73,
+    "top_companies": {
+      "BANK OF AMERICA, NATIONAL ASSOCIATION": 0.135,
+      "CITIBANK, N.A.": 0.127,
+      "JPMORGAN CHASE & CO.": 0.094
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.0,
+    "templated": false,
+    "top_issues": {
+      "Problem with a purchase shown on your statement": 0.785,
+      "Other features, terms, or problems": 0.062,
+      "Fees or interest": 0.041
+    },
+    "top_sub_issues": {
+      "Credit card company isn't resolving a dispute about a purchase on your statement": 0.403,
+      "Card was charged for something you did not purchase with the card": 0.377,
+      "Problem with fees": 0.034
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 68,
+      "2025-06-30": 66,
+      "2025-07-07": 67,
+      "2025-07-14": 66,
+      "2025-07-21": 75,
+      "2025-07-28": 69,
+      "2025-08-04": 66,
+      "2025-08-11": 66,
+      "2025-08-18": 71,
+      "2025-08-25": 72,
+      "2025-09-01": 74,
+      "2025-09-08": 67,
+      "2025-09-15": 69,
+      "2025-09-22": 85,
+      "2025-09-29": 64,
+      "2025-10-06": 44,
+      "2025-10-13": 66,
+      "2025-10-20": 62,
+      "2025-10-27": 76,
+      "2025-11-03": 68,
+      "2025-11-10": 91,
+      "2025-11-17": 75,
+      "2025-11-24": 68,
+      "2025-12-01": 66
+    },
+    "evidence": [
+      {
+        "complaint_id": 17850859,
+        "date_received": "2025-11-24",
+        "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+        "issue": "Problem with a purchase shown on your statement",
+        "similarity": 0.823,
+        "narrative": "The company response was they needed more time. That was XXXX days ago. This information was suppose to have already been reviewed by Bank of America based on there denial letter dated XX/XX/year>. Which states that they have receive purchase receipts and contacted the vendors. No information has been provided from any of the fraudulent charges that I have disputed from XX/XX/year>. I have sent numerous request and have provided additional proof that I did not authorize any of the disputed charges. The Debit Fraud Department, reopened the XXXX fraud cases which had been filed based on the ..."
+      },
+      {
+        "complaint_id": 17877259,
+        "date_received": "2025-11-16",
+        "company": "UNITED SERVICES AUTOMOBILE ASSOCIATION",
+        "issue": "Problem with a purchase shown on your statement",
+        "similarity": 0.812,
+        "narrative": "THESE ARE FRAUDULENT DEBIT CARD CHARGES reflected in USAA dispute XXXX. Criminals duplicated my debit card. I DID NOT MAKE ANY OF THESE PURCHASES. Business Name Store ID Location Charge XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX TX XXXX {$57.00} XXXX XXXX XXXX XXXX XXXX Highway XXXX, XXXX XXXX TX XXXX {$520.00} XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX, TX XXXX, {$65.00} XXXX XXXX XXXX XXXX XXXX XXXX XXXX {$200.00} XXXX XXXX XXXX XXXX XXXX XXXX. XXXX, TX XXXX {$70.00} Target XXXX XXXX XXXX XXXX XXXX XXXX TX XXXX {$240.00} XXXX XXXX XXXX XXXX XXXX XXXX TX XXXX {$40.00} XXXX XXXX, TX {$3.00} ..."
+      },
+      {
+        "complaint_id": 15995152,
+        "date_received": "2025-09-17",
+        "company": "Atlanticus Services Corporation",
+        "issue": "Problem with a purchase shown on your statement",
+        "similarity": 0.809,
+        "narrative": "I a send an email to formally dispute several transactions on my account ending in XXXX that were incorrectly deemed my responsibility, despite the fact that I did not authorize them and have never visited the locations where they occurred. For a total amount of {$670.00} The fraudulent transactions in question include : XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX I reside in XXXX, XXXX, and have never been to XXXX, XXXX, XXXX XXXX XXXX for these purchases. I have never shopped at any of these establishments. These charges are fraudulent, and I am deeply concerned ..."
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "theme": "bank_account:06",
+    "name": "wells / fargo / claim",
+    "terms": [
+      "wells",
+      "fargo",
+      "wells fargo",
+      "claim",
+      "fraud",
+      "transaction",
+      "transactions",
+      "checking"
+    ],
+    "product_group": "bank_account",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 69.6,
+    "points": {
+      "volume": 15.8,
+      "growth": 22.2,
+      "severity": 25.0,
+      "response": 6.5
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 640,
+    "growth_z_last4w": 2.66,
+    "growth_pct_last4w_vs_prev": -0.03,
+    "severity_share": 0.544,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.487,
+      "money_lost": 0.025,
+      "account_frozen": 0.095,
+      "home_or_wage_loss": 0.019
+    },
+    "untimely_share": 0.0,
+    "no_relief_share": 0.825,
+    "n_companies": 4,
+    "top_companies": {
+      "WELLS FARGO & COMPANY": 0.995,
+      "CAPITAL ONE FINANCIAL CORPORATION": 0.002,
+      "SOFI TECHNOLOGIES, INC.": 0.002
+    },
+    "concentrated_in_one_company": true,
+    "template_share": 0.0,
+    "templated": false,
+    "top_issues": {
+      "Managing an account": 0.561,
+      "Problem with a lender or other company charging your account": 0.192,
+      "Closing an account": 0.091
+    },
+    "top_sub_issues": {
+      "Problem using a debit or ATM card": 0.178,
+      "Deposits and withdrawals": 0.162,
+      "Transaction was not authorized": 0.161
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 51,
+      "2025-06-30": 53,
+      "2025-07-07": 58,
+      "2025-07-14": 72,
+      "2025-07-21": 77,
+      "2025-07-28": 66,
+      "2025-08-04": 59,
+      "2025-08-11": 64,
+      "2025-08-18": 61,
+      "2025-08-25": 66,
+      "2025-09-01": 49,
+      "2025-09-08": 51,
+      "2025-09-15": 49,
+      "2025-09-22": 52,
+      "2025-09-29": 65,
+      "2025-10-06": 46,
+      "2025-10-13": 51,
+      "2025-10-20": 59,
+      "2025-10-27": 47,
+      "2025-11-03": 62,
+      "2025-11-10": 45,
+      "2025-11-17": 70,
+      "2025-11-24": 41,
+      "2025-12-01": 53
+    },
+    "evidence": [
+      {
+        "complaint_id": 18053284,
+        "date_received": "2025-12-02",
+        "company": "WELLS FARGO & COMPANY",
+        "issue": "Managing an account",
+        "similarity": 0.886,
+        "narrative": "I HAVE ATTACHED THE CASE FILE FROM XXXX XXXX XXXX XXXX DEPARTMENT. CASE # XXXX BOTTOM LINE ARREST WARRANT ISSUED FOR THE FRAUDSTER WHO IS A WELLS FARGO CUSTOMER. WELLS FARGO SHOULD COLLECT THEIR MONEY THROUGH THE COURT VIA RESTITION FROM THEIR WELLS FARGO ACCOUNT HOLDER WHO IS CHARGED WITH FRAUD/SWINDLE. PLEASE SEE ARREST WARRANT ATTACHED. WELLS FARGO PAY ME MY $! XXXX PLUS {$10000.00} FOR THE STRESS, LOSS TIME AT WORK, AND TIME AWAY FROM FAMILY GRAND TOTAL OF {$29000.00}"
+      }
+    ]
+  },
+  {
+    "rank": 11,
+    "theme": "credit_reporting:05",
+    "name": "inquiry / inquiries / unauthorized",
+    "terms": [
+      "inquiry",
+      "inquiries",
+      "unauthorized",
+      "date inquiry",
+      "hard",
+      "authorized",
+      "inquiries report",
+      "unauthorized inquiries"
+    ],
+    "product_group": "credit_reporting",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 68.9,
+    "points": {
+      "volume": 27.3,
+      "growth": 11.4,
+      "severity": 25.3,
+      "response": 4.8
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 8242,
+    "growth_z_last4w": 1.22,
+    "growth_pct_last4w_vs_prev": 0.162,
+    "severity_share": 0.586,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.585,
+      "money_lost": 0.0,
+      "account_frozen": 0.006,
+      "home_or_wage_loss": 0.0
+    },
+    "untimely_share": 0.001,
+    "no_relief_share": 0.745,
+    "n_companies": 136,
+    "top_companies": {
+      "TRANSUNION INTERMEDIATE HOLDINGS, INC.": 0.367,
+      "EQUIFAX, INC.": 0.325,
+      "Experian Information Solutions Inc.": 0.239
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.503,
+    "templated": true,
+    "top_issues": {
+      "Improper use of your report": 0.525,
+      "Incorrect information on your report": 0.422,
+      "Problem with a company's investigation into an existing problem": 0.049
+    },
+    "top_sub_issues": {
+      "Credit inquiries on your report that you don't recognize": 0.45,
+      "Information belongs to someone else": 0.37,
+      "Reporting company used your report improperly": 0.074
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 1341,
+      "2025-06-30": 1158,
+      "2025-07-07": 1285,
+      "2025-07-14": 1507,
+      "2025-07-21": 1448,
+      "2025-07-28": 1507,
+      "2025-08-04": 1417,
+      "2025-08-11": 1431,
+      "2025-08-18": 983,
+      "2025-08-25": 881,
+      "2025-09-01": 718,
+      "2025-09-08": 811,
+      "2025-09-15": 635,
+      "2025-09-22": 868,
+      "2025-09-29": 658,
+      "2025-10-06": 451,
+      "2025-10-13": 673,
+      "2025-10-20": 543,
+      "2025-10-27": 643,
+      "2025-11-03": 742,
+      "2025-11-10": 809,
+      "2025-11-17": 853,
+      "2025-11-24": 672,
+      "2025-12-01": 695
+    },
+    "evidence": [
+      {
+        "complaint_id": 17754824,
+        "date_received": "2025-12-04",
+        "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+        "issue": "Problem with a company's investigation into an existing problem",
+        "similarity": 0.912,
+        "narrative": "In XXXX, I noticed several hard inquiries on my TransUnion credit report from companies I did not authorize or give permission to pull my credit. These inquiries have negatively affected my credit score and were not initiated by me. The unauthorized inquiries include : XXXX XXXX XXXX Inquiry on XX/XX/XXXX XXXX XXXX XXXX Inquiries on XX/XX/XXXX and XX/XX/XXXX XXXX XXXX XXXX XXXX ( multiple inquiries ) Inquiries on XX/XX/XXXX, XX/XX/XXXX, XX/XX/XXXX, and XX/XX/XXXX I did not apply for credit with several of these companies, nor did I give permission for my credit to be accessed on these dates. ..."
+      },
+      {
+        "complaint_id": 17328589,
+        "date_received": "2025-11-18",
+        "company": "Experian Information Solutions Inc.",
+        "issue": "Improper use of your report",
+        "similarity": 0.897,
+        "narrative": "I am disputing several hard inquiries on my credit report that I did not authorize. I never applied for credit with those companies, and these inquiries were not made by me. I already contacted the credit bureaus, but the inquiries were not removed. I am requesting a proper reinvestigation and the deletion of any inquiry that can not be verified as mine, as required under the FCRA. XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX ..."
+      },
+      {
+        "complaint_id": 17329176,
+        "date_received": "2025-11-18",
+        "company": "EQUIFAX, INC.",
+        "issue": "Improper use of your report",
+        "similarity": 0.897,
+        "narrative": "I am disputing several hard inquiries on my credit report that I did not authorize. I never applied for credit with those companies, and these inquiries were not made by me. I already contacted the credit bureaus, but the inquiries were not removed. I am requesting a proper reinvestigation and the deletion of any inquiry that can not be verified as mine, as required under the FCRA. XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX ..."
+      }
+    ]
+  },
+  {
+    "rank": 12,
+    "theme": "debt_collection:03",
+    "name": "inaccurate / fcra / dispute",
+    "terms": [
+      "inaccurate",
+      "fcra",
+      "dispute",
+      "investigation",
+      "act",
+      "fair",
+      "debt",
+      "fair reporting"
+    ],
+    "product_group": "debt_collection",
+    "action": "investigate now",
+    "owner": "Risk & fraud operations",
+    "priority": 68.8,
+    "points": {
+      "volume": 26.0,
+      "growth": 24.4,
+      "severity": 12.0,
+      "response": 6.3
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 3036,
+    "growth_z_last4w": 6.62,
+    "growth_pct_last4w_vs_prev": 0.213,
+    "severity_share": 0.236,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.201,
+      "money_lost": 0.001,
+      "account_frozen": 0.023,
+      "home_or_wage_loss": 0.033
+    },
+    "untimely_share": 0.0165,
+    "no_relief_share": 0.805,
+    "n_companies": 391,
+    "top_companies": {
+      "Resurgent Capital Services L.P.": 0.078,
+      "TRANSUNION INTERMEDIATE HOLDINGS, INC.": 0.064,
+      "EQUIFAX, INC.": 0.062
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.044,
+    "templated": false,
+    "top_issues": {
+      "Attempts to collect debt not owed": 0.437,
+      "False statements or representation": 0.233,
+      "Written notification about debt": 0.163
+    },
+    "top_sub_issues": {
+      "Debt is not yours": 0.288,
+      "Attempted to collect wrong amount": 0.228,
+      "Didn't receive enough information to verify debt": 0.1
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 197,
+      "2025-06-30": 188,
+      "2025-07-07": 252,
+      "2025-07-14": 215,
+      "2025-07-21": 247,
+      "2025-07-28": 241,
+      "2025-08-04": 244,
+      "2025-08-11": 224,
+      "2025-08-18": 204,
+      "2025-08-25": 264,
+      "2025-09-01": 289,
+      "2025-09-08": 255,
+      "2025-09-15": 258,
+      "2025-09-22": 262,
+      "2025-09-29": 239,
+      "2025-10-06": 170,
+      "2025-10-13": 249,
+      "2025-10-20": 247,
+      "2025-10-27": 205,
+      "2025-11-03": 260,
+      "2025-11-10": 360,
+      "2025-11-17": 264,
+      "2025-11-24": 275,
+      "2025-12-01": 247
+    },
+    "evidence": [
+      {
+        "complaint_id": 17187502,
+        "date_received": "2025-11-12",
+        "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+        "issue": "False statements or representation",
+        "similarity": 0.888,
+        "narrative": "TRANS UNION LLC XXXX XXXX XXXX XXXX XXXX IL XXXX Re : Cease and Desist Immediate Removal of Inaccurate and Unverifiable Account Information ; Request for Verifiable Ownership and Validation Consumer : XXXX XXXX XXXX XXXX Current Address on file : XXXX XXXX XXXX XXXX, XXXX, TX XXXX Subject : Disputed accounts ceasing reporting of unverified items and request for verifiable ownership and validation ; removal if unverified To Whom It May Concern : I am writing to formally dispute and promptly remove certain accounts that TransUnion currently lists on my credit file. Im sending this under the ..."
+      },
+      {
+        "complaint_id": 17190925,
+        "date_received": "2025-11-12",
+        "company": "Experian Information Solutions Inc.",
+        "issue": "False statements or representation",
+        "similarity": 0.887,
+        "narrative": "EXPERIAN XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX, CA XXXX Re : Cease and Desist Immediate Removal of Inaccurate and Unverifiable Account Information ; Request for Verifiable Ownership and Validation Consumer : XXXX XXXX XXXX XXXX Current Address on file : XXXX XXXX XXXX XXXX, XXXX, TX XXXX Subject : Disputed accounts ceasing reporting of unverified items and request for verifiable ownership and validation ; removal if unverified To Whom It May Concern : I am writing to formally dispute and promptly remove certain accounts that TransUnion currently lists on my credit file. Im sending this ..."
+      },
+      {
+        "complaint_id": 16553503,
+        "date_received": "2025-10-13",
+        "company": "Exeter Finance, LLC.",
+        "issue": "False statements or representation",
+        "similarity": 0.88,
+        "narrative": "Formal Legal Dispute Inaccurate, Unverifiable Reporting & Privacy Violations Date : XX/XX/XXXX To : Exeter Finance LLC XXXX. XXXX XXXX XXXX, XX/XX/XXXXXXXX From : XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXX/XX/XXXXXXXX Date of Birth : XX/XX/XXXX Last XXXX of SSN : XXXX Re : Formal Dispute Violation of Federal Law and Request for Verification of Account Reporting This letter serves as a formal notification that the undersigned disputes the accuracy, completeness, and verifiability of information you are furnishing to consumer reporting agencies. The accounts listed below have been identified as ..."
+      }
+    ]
+  },
+  {
+    "rank": 13,
+    "theme": "payments:11",
+    "name": "wells / fargo / wire",
+    "terms": [
+      "wells",
+      "fargo",
+      "wells fargo",
+      "wire",
+      "fraud",
+      "transfer",
+      "claim",
+      "funds"
+    ],
+    "product_group": "payments",
+    "action": "investigate now",
+    "owner": "Risk & fraud operations",
+    "priority": 65.7,
+    "points": {
+      "volume": 4.3,
+      "growth": 23.3,
+      "severity": 28.0,
+      "response": 10.0
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 160,
+    "growth_z_last4w": 4.1,
+    "growth_pct_last4w_vs_prev": 0.333,
+    "severity_share": 0.681,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.65,
+      "money_lost": 0.05,
+      "account_frozen": 0.087,
+      "home_or_wage_loss": 0.013
+    },
+    "untimely_share": 0.0,
+    "no_relief_share": 0.938,
+    "n_companies": 3,
+    "top_companies": {
+      "WELLS FARGO & COMPANY": 0.988,
+      "CITIBANK, N.A.": 0.006,
+      "Block, Inc.": 0.006
+    },
+    "concentrated_in_one_company": true,
+    "template_share": 0.0,
+    "templated": false,
+    "top_issues": {
+      "Fraud or scam": 0.556,
+      "Other transaction problem": 0.175,
+      "Unauthorized transactions or other transaction problem": 0.075
+    },
+    "top_sub_issues": {},
+    "weekly_counts_last_24w": {
+      "2025-06-23": 17,
+      "2025-06-30": 19,
+      "2025-07-07": 9,
+      "2025-07-14": 11,
+      "2025-07-21": 14,
+      "2025-07-28": 22,
+      "2025-08-04": 21,
+      "2025-08-11": 11,
+      "2025-08-18": 23,
+      "2025-08-25": 12,
+      "2025-09-01": 7,
+      "2025-09-08": 13,
+      "2025-09-15": 18,
+      "2025-09-22": 13,
+      "2025-09-29": 12,
+      "2025-10-06": 6,
+      "2025-10-13": 13,
+      "2025-10-20": 12,
+      "2025-10-27": 15,
+      "2025-11-03": 7,
+      "2025-11-10": 11,
+      "2025-11-17": 14,
+      "2025-11-24": 12,
+      "2025-12-01": 27
+    },
+    "evidence": [
+      {
+        "complaint_id": 16022050,
+        "date_received": "2025-09-18",
+        "company": "WELLS FARGO & COMPANY",
+        "issue": "Fraud or scam",
+        "similarity": 0.897,
+        "narrative": "In XX/XX/year> I received a letter from Wells Fargo about a wire transfer of XXXX to XXXX I have never had an account with Wells Fargo and I did not authorize this account or transaction I immediately called Wells Fargo and they opened a case but could not explain how the account was opened due to privacy rules I am concerned that Wells Fargo allowed an account to be opened in my name without proper verification and I want written confirmation that I am not responsible for this account"
+      }
+    ]
+  },
+  {
+    "rank": 14,
+    "theme": "credit_reporting:10",
+    "name": "matter / action / unauthorized",
+    "terms": [
+      "matter",
+      "action",
+      "unauthorized",
+      "entries",
+      "removal",
+      "writing",
+      "immediate",
+      "inaccurate"
+    ],
+    "product_group": "credit_reporting",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 65.3,
+    "points": {
+      "volume": 29.7,
+      "growth": 10.3,
+      "severity": 24.0,
+      "response": 1.3
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 20486,
+    "growth_z_last4w": 1.2,
+    "growth_pct_last4w_vs_prev": 0.04,
+    "severity_share": 0.493,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.49,
+      "money_lost": 0.0,
+      "account_frozen": 0.003,
+      "home_or_wage_loss": 0.0
+    },
+    "untimely_share": 0.0003,
+    "no_relief_share": 0.602,
+    "n_companies": 96,
+    "top_companies": {
+      "EQUIFAX, INC.": 0.371,
+      "TRANSUNION INTERMEDIATE HOLDINGS, INC.": 0.359,
+      "Experian Information Solutions Inc.": 0.259
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.843,
+    "templated": true,
+    "top_issues": {
+      "Incorrect information on your report": 0.504,
+      "Improper use of your report": 0.373,
+      "Problem with a company's investigation into an existing problem": 0.116
+    },
+    "top_sub_issues": {
+      "Reporting company used your report improperly": 0.364,
+      "Information belongs to someone else": 0.339,
+      "Their investigation did not fix an error on your report": 0.099
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 3011,
+      "2025-06-30": 2161,
+      "2025-07-07": 2472,
+      "2025-07-14": 2590,
+      "2025-07-21": 2949,
+      "2025-07-28": 2557,
+      "2025-08-04": 2354,
+      "2025-08-11": 2983,
+      "2025-08-18": 1803,
+      "2025-08-25": 1905,
+      "2025-09-01": 1648,
+      "2025-09-08": 1925,
+      "2025-09-15": 1415,
+      "2025-09-22": 1614,
+      "2025-09-29": 1688,
+      "2025-10-06": 1689,
+      "2025-10-13": 2263,
+      "2025-10-20": 1384,
+      "2025-10-27": 1668,
+      "2025-11-03": 1758,
+      "2025-11-10": 1857,
+      "2025-11-17": 1855,
+      "2025-11-24": 1663,
+      "2025-12-01": 1632
+    },
+    "evidence": [
+      {
+        "complaint_id": 17042196,
+        "date_received": "2025-11-05",
+        "company": "DriveTime",
+        "issue": "Problem with a company's investigation into an existing problem",
+        "similarity": 0.83,
+        "narrative": "XXXX XXXX XXXX XXXX XXXX, XXXX : XXXX. XXXX XXXX, TX XXXX : Formal Dispute of Inaccurate and Fraudulent Information on My Experian Credit ReportTo Whom It XXXX Concern, I am writing to formally dispute several inaccurate and negative items on my credit report with Experian. This dispute is in connection with fraudulent activity that has compromised my personal information and resulted in erroneous reporting on my credit file.After reviewing my credit report, I have identified multiple false and negative entries that were reported inaccurately and are the result of unauthorized access to my ..."
+      },
+      {
+        "complaint_id": 17506413,
+        "date_received": "2025-11-26",
+        "company": "Experian Information Solutions Inc.",
+        "issue": "Incorrect information on your report",
+        "similarity": 0.827,
+        "narrative": "I am writing to file a formal complaint regarding fraudulent accounts recently reported by XXXX under my name. While I have had a legitimate account with XXXX in the past, the new accounts and the purchases associated with them are not mine. I did not open these new accounts, authorize any of the transactions, or approve any additional lines of credit. XXXX has reported these fraudulent accounts to the credit bureaus, including multiple late payments that I did not incur. These incorrect negative marks have already caused significant harm to my credit score. I have attempted to resolve this ..."
+      },
+      {
+        "complaint_id": 17504198,
+        "date_received": "2025-11-26",
+        "company": "EQUIFAX, INC.",
+        "issue": "Incorrect information on your report",
+        "similarity": 0.827,
+        "narrative": "I am writing to file a formal complaint regarding fraudulent accounts recently reported by XXXX under my name. While I have had a legitimate account with XXXX in the past, the new accounts and the purchases associated with them are not mine. I did not open these new accounts, authorize any of the transactions, or approve any additional lines of credit. XXXX has reported these fraudulent accounts to the credit bureaus, including multiple late payments that I did not incur. These incorrect negative marks have already caused significant harm to my credit score. I have attempted to resolve this ..."
+      }
+    ]
+  },
+  {
+    "rank": 15,
+    "theme": "credit_card:05",
+    "name": "identity / theft / fraudulent",
+    "terms": [
+      "identity",
+      "theft",
+      "identity theft",
+      "fraudulent",
+      "application",
+      "fraud",
+      "inquiry",
+      "capital"
+    ],
+    "product_group": "credit_card",
+    "action": "roadmap candidate",
+    "owner": "Risk & fraud operations",
+    "priority": 63.5,
+    "points": {
+      "volume": 17.0,
+      "growth": 15.8,
+      "severity": 27.3,
+      "response": 3.3
+    },
+    "window": [
+      "2025-09-15",
+      "2025-12-07"
+    ],
+    "complaints_in_window": 774,
+    "growth_z_last4w": 1.62,
+    "growth_pct_last4w_vs_prev": 0.567,
+    "severity_share": 0.647,
+    "severity_breakdown": {
+      "fraud_or_identity_theft": 0.625,
+      "money_lost": 0.014,
+      "account_frozen": 0.078,
+      "home_or_wage_loss": 0.001
+    },
+    "untimely_share": 0.0039,
+    "no_relief_share": 0.711,
+    "n_companies": 84,
+    "top_companies": {
+      "CAPITAL ONE FINANCIAL CORPORATION": 0.164,
+      "CITIBANK, N.A.": 0.093,
+      "SYNCHRONY FINANCIAL": 0.081
+    },
+    "concentrated_in_one_company": false,
+    "template_share": 0.128,
+    "templated": false,
+    "top_issues": {
+      "Getting a credit card": 0.685,
+      "Incorrect information on your report": 0.068,
+      "Problem with a purchase shown on your statement": 0.059
+    },
+    "top_sub_issues": {
+      "Card opened without my consent or knowledge": 0.573,
+      "Application denied": 0.053,
+      "Information belongs to someone else": 0.045
+    },
+    "weekly_counts_last_24w": {
+      "2025-06-23": 95,
+      "2025-06-30": 73,
+      "2025-07-07": 85,
+      "2025-07-14": 88,
+      "2025-07-21": 92,
+      "2025-07-28": 106,
+      "2025-08-04": 94,
+      "2025-08-11": 70,
+      "2025-08-18": 81,
+      "2025-08-25": 85,
+      "2025-09-01": 84,
+      "2025-09-08": 88,
+      "2025-09-15": 91,
+      "2025-09-22": 75,
+      "2025-09-29": 53,
+      "2025-10-06": 30,
+      "2025-10-13": 37,
+      "2025-10-20": 56,
+      "2025-10-27": 50,
+      "2025-11-03": 42,
+      "2025-11-10": 111,
+      "2025-11-17": 78,
+      "2025-11-24": 81,
+      "2025-12-01": 70
+    },
+    "evidence": [
+      {
+        "complaint_id": 17904595,
+        "date_received": "2025-11-25",
+        "company": "CITIBANK, N.A.",
+        "issue": "Getting a credit card",
+        "similarity": 0.771,
+        "narrative": "In XX/XX/XXXX, I discovered a Citibank credit card on my credit report that I did not open. The account was opened in XX/XX/XXXX with a balance of approximately {$47000.00}. I did not apply for this card, did not receive it, and had no knowledge of its existence until reviewing my credit report. This account was opened using my maiden name, which I have not used since XXXX. I arrived in the United States on XX/XX/XXXX, and I received my Social Security number only at the end of XX/XX/XXXX. The first and only credit card I was eligible for at that time was a secured credit card from XXXX XXXX ..."
+      },
+      {
+        "complaint_id": 15970789,
+        "date_received": "2025-09-17",
+        "company": "TD BANK US HOLDING COMPANY",
+        "issue": "Incorrect information on your report",
+        "similarity": 0.753,
+        "narrative": "Subject : Report of Fraudulent Accounts and Identity Theft Dear [ Credit Bureau/Financial Institution ] , I am writing to formally report multiple fraudulent accounts opened in my name without my knowledge or consent. I have recently discovered that the following accounts were opened under my personal information : Nordstrom/TD Bank Date Opened : XX/XX/2021 I did not apply for or authorize the opening of any of these accounts, and I believe I am a victim of identity theft. As a result, I am requesting that these accounts be investigated, removed from my credit file, and that all necessary ..."
+      },
+      {
+        "complaint_id": 17250552,
+        "date_received": "2025-11-14",
+        "company": "Chime Financial Inc",
+        "issue": "Getting a credit card",
+        "similarity": 0.74,
+        "narrative": "A credit card was fraudulently opened in my name by Chime even though I had an active credit freeze with all three major credit bureaus : XXXX XXXX and XXXX. I did not apply for this credit card, authorize the inquiry, or give permission for any new account to be created. The purpose of a credit freeze is to prevent exactly this type of unauthorized activity, so the fact that this account was opened despite the freeze is extremely concerning and suggests a failure in the identity verification or credit access process. I confirmed that my credit freeze was active at the time the account was ..."
+      }
+    ]
+  }
+]

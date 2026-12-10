@@ -1,0 +1,50 @@
+{
+  "test": {
+    "rows": 64459,
+    "date_min": "2025-07-01",
+    "date_max": "2026-07-29",
+    "class_share": {
+      "credit_reporting": 0.6199,
+      "debt_collection": 0.1444,
+      "bank_account": 0.0665,
+      "credit_card": 0.0654,
+      "payments": 0.038,
+      "mortgage": 0.0233,
+      "vehicle_loan": 0.0185,
+      "personal_loan": 0.0122,
+      "student_loan": 0.0119
+    }
+  },
+  "train": {
+    "rows": 131765,
+    "date_min": "2021-05-01",
+    "date_max": "2024-06-30",
+    "class_share": {
+      "credit_reporting": 0.6986,
+      "debt_collection": 0.0955,
+      "credit_card": 0.0653,
+      "bank_account": 0.0518,
+      "mortgage": 0.0304,
+      "payments": 0.0231,
+      "vehicle_loan": 0.014,
+      "student_loan": 0.0123,
+      "personal_loan": 0.0089
+    }
+  },
+  "validation": {
+    "rows": 115103,
+    "date_min": "2024-07-01",
+    "date_max": "2025-06-30",
+    "class_share": {
+      "credit_reporting": 0.764,
+      "debt_collection": 0.0757,
+      "payments": 0.0544,
+      "bank_account": 0.0395,
+      "credit_card": 0.0317,
+      "mortgage": 0.0112,
+      "student_loan": 0.0098,
+      "vehicle_loan": 0.0085,
+      "personal_loan": 0.0052
+    }
+  }
+}

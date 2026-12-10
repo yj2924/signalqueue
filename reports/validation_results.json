@@ -1,0 +1,42 @@
+{
+  "dummy": {
+    "val_macro_f1": 0.09624485596707819,
+    "val_accuracy": 0.763985300122499,
+    "fit_seconds": 0.01390632100003586,
+    "n_train": 131765,
+    "n_validation": 115103,
+    "model_path": "models/dummy.joblib"
+  },
+  "naive_bayes": {
+    "val_macro_f1": 0.6371630329984387,
+    "val_accuracy": 0.8327411101361389,
+    "fit_seconds": 26.167969638000045,
+    "n_train": 131765,
+    "n_validation": 115103,
+    "model_path": "models/naive_bayes.joblib"
+  },
+  "logistic_regression": {
+    "val_macro_f1": 0.7170195718336143,
+    "val_accuracy": 0.8505338696645613,
+    "fit_seconds": 141.661190659,
+    "n_train": 131765,
+    "n_validation": 115103,
+    "model_path": "models/logistic_regression.joblib"
+  },
+  "hashing_sgd": {
+    "val_macro_f1": 0.7427414560260042,
+    "val_accuracy": 0.8908108389876893,
+    "fit_seconds": 29.034922232999975,
+    "n_train": 131765,
+    "n_validation": 115103,
+    "model_path": "models/hashing_sgd.joblib"
+  },
+  "lightgbm": {
+    "val_macro_f1": 0.57448414395652,
+    "val_accuracy": 0.8329148675534087,
+    "fit_seconds": 407.58406776900006,
+    "n_train": 131765,
+    "n_validation": 115103,
+    "model_path": "models/lightgbm.joblib"
+  }
+}

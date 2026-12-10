@@ -1,0 +1,1492 @@
+{
+  "n_assigned": 3119210,
+  "n_themes": 92,
+  "severity_patterns": {
+    "fraud_or_identity_theft": "\\b(identity theft|stolen identity|fraud\\w*|scam\\w*|unauthori[sz]ed)\\b",
+    "money_lost": "\\b(lost (my )?money|never (got|received) (my )?(money|refund|funds)|stole|missing funds|charged twice|double charged)\\b",
+    "account_frozen": "\\b(froze|frozen|freez\\w*|locked out|account (was )?(closed|restricted)|hold on (my )?(funds|account))\\b",
+    "home_or_wage_loss": "\\b(foreclos\\w*|evict\\w*|garnish\\w*|repossess\\w*)\\b"
+  },
+  "severe_share": 0.355671788690085,
+  "groups": {
+    "bank_account": {
+      "n_docs_fit": 15664,
+      "n_topics": 12,
+      "n_issues": 12,
+      "nmi_vs_issue": 0.16050473606425048,
+      "ari_vs_issue": 0.07480683624692842,
+      "purity_vs_issue": 0.6024004085801838,
+      "baseline_purity_majority_issue": 0.5413687436159347,
+      "topics": {
+        "bank_account:00": {
+          "terms": [
+            "claim",
+            "dispute",
+            "transactions",
+            "charges",
+            "transaction",
+            "denied",
+            "fraud",
+            "debit"
+          ],
+          "share_of_group": 0.12761746680286007,
+          "top_issue": "Managing an account",
+          "name": "claim / dispute / transactions"
+        },
+        "bank_account:01": {
+          "terms": [
+            "chime",
+            "dispute",
+            "denied",
+            "transaction",
+            "closed",
+            "transactions",
+            "charges",
+            "refund"
+          ],
+          "share_of_group": 0.05056179775280899,
+          "top_issue": "Managing an account",
+          "name": "chime / dispute / denied"
+        },
+        "bank_account:02": {
+          "terms": [
+            "practices",
+            "transactions",
+            "navy federal",
+            "navy",
+            "fees",
+            "federal",
+            "similar practices",
+            "having sufficient"
+          ],
+          "share_of_group": 0.03875127681307457,
+          "top_issue": "Problem caused by your funds being low",
+          "name": "practices / transactions / navy federal"
+        },
+        "bank_account:03": {
+          "terms": [
+            "funds",
+            "matter",
+            "access",
+            "unauthorized",
+            "explanation",
+            "resolution",
+            "dispute",
+            "cfpb"
+          ],
+          "share_of_group": 0.09339887640449439,
+          "top_issue": "Managing an account",
+          "name": "funds / matter / access"
+        },
+        "bank_account:04": {
+          "terms": [
+            "check",
+            "funds",
+            "deposited",
+            "deposit",
+            "hold",
+            "checks",
+            "chase",
+            "branch"
+          ],
+          "share_of_group": 0.10916751787538305,
+          "top_issue": "Managing an account",
+          "name": "check / funds / deposited"
+        },
+        "bank_account:05": {
+          "terms": [
+            "fees",
+            "overdraft",
+            "fee",
+            "charged",
+            "overdraft fees",
+            "balance",
+            "overdraft fee",
+            "charge"
+          ],
+          "share_of_group": 0.055669050051072526,
+          "top_issue": "Problem caused by your funds being low",
+          "name": "fees / overdraft / fee"
+        },
+        "bank_account:06": {
+          "terms": [
+            "wells",
+            "fargo",
+            "wells fargo",
+            "claim",
+            "fraud",
+            "transaction",
+            "transactions",
+            "checking"
+          ],
+          "share_of_group": 0.07801327885597549,
+          "top_issue": "Managing an account",
+          "name": "wells / fargo / claim"
+        },
+        "bank_account:07": {
+          "terms": [
+            "bonus",
+            "promotion",
+            "offer",
+            "deposit",
+            "checking",
+            "direct",
+            "opening",
+            "promotional"
+          ],
+          "share_of_group": 0.03351634320735444,
+          "top_issue": "Opening an account",
+          "name": "bonus / promotion / offer"
+        },
+        "bank_account:08": {
+          "terms": [
+            "funds",
+            "transfer",
+            "access",
+            "customer",
+            "closed",
+            "savings",
+            "checking",
+            "service"
+          ],
+          "share_of_group": 0.252170582226762,
+          "top_issue": "Managing an account",
+          "name": "funds / transfer / access"
+        },
+        "bank_account:09": {
+          "terms": [
+            "chase",
+            "fraud",
+            "checking",
+            "america",
+            "identity",
+            "closed",
+            "fraudulent",
+            "address"
+          ],
+          "share_of_group": 0.11427477017364658,
+          "top_issue": "Managing an account",
+          "name": "chase / fraud / checking"
+        },
+        "bank_account:10": {
+          "terms": [
+            "cash app",
+            "app",
+            "cash",
+            "dispute",
+            "refund",
+            "transaction",
+            "support",
+            "transactions"
+          ],
+          "share_of_group": 0.023174157303370788,
+          "top_issue": "Managing an account",
+          "name": "cash app / dispute / refund"
+        },
+        "bank_account:11": {
+          "terms": [
+            "navy",
+            "navy federal",
+            "federal",
+            "union",
+            "federal union",
+            "nfcu",
+            "funds",
+            "fraud"
+          ],
+          "share_of_group": 0.02368488253319714,
+          "top_issue": "Managing an account",
+          "name": "navy / federal / union"
+        }
+      }
+    },
+    "credit_card": {
+      "n_docs_fit": 16460,
+      "n_topics": 12,
+      "n_issues": 23,
+      "nmi_vs_issue": 0.28559353065918514,
+      "ari_vs_issue": 0.18942648776386645,
+      "purity_vs_issue": 0.46944106925880924,
+      "baseline_purity_majority_issue": 0.25972053462940464,
+      "topics": {
+        "credit_card:00": {
+          "terms": [
+            "customer",
+            "service",
+            "chase",
+            "customer service",
+            "capital",
+            "check",
+            "points",
+            "times"
+          ],
+          "share_of_group": 0.20625759416767922,
+          "top_issue": "Other features, terms, or problems",
+          "name": "customer / service / chase"
+        },
+        "credit_card:01": {
+          "terms": [
+            "charges",
+            "fraud",
+            "fraudulent",
+            "transactions",
+            "charge",
+            "claim",
+            "fraudulent charges",
+            "unauthorized"
+          ],
+          "share_of_group": 0.09027946537059538,
+          "top_issue": "Problem with a purchase shown on your statement",
+          "name": "charges / fraud / fraudulent"
+        },
+        "credit_card:02": {
+          "terms": [
+            "closed",
+            "limit",
+            "score",
+            "synchrony",
+            "cards",
+            "balance",
+            "reason",
+            "closure"
+          ],
+          "share_of_group": 0.07861482381530985,
+          "top_issue": "Closing your account",
+          "name": "closed / limit / score"
+        },
+        "credit_card:03": {
+          "terms": [
+            "american",
+            "american express",
+            "express",
+            "amex",
+            "offer",
+            "points",
+            "charge",
+            "dispute"
+          ],
+          "share_of_group": 0.03718104495747266,
+          "top_issue": "Problem with a purchase shown on your statement",
+          "name": "american / express / amex"
+        },
+        "credit_card:04": {
+          "terms": [
+            "late",
+            "usc",
+            "consistently",
+            "update",
+            "error",
+            "late remarks",
+            "remarks",
+            "timely"
+          ],
+          "share_of_group": 0.08213851761846902,
+          "top_issue": "Problem with a company's investigation into an existing problem",
+          "name": "late / usc / consistently"
+        },
+        "credit_card:05": {
+          "terms": [
+            "identity",
+            "theft",
+            "identity theft",
+            "fraudulent",
+            "application",
+            "fraud",
+            "inquiry",
+            "capital"
+          ],
+          "share_of_group": 0.1034629404617254,
+          "top_issue": "Getting a credit card",
+          "name": "identity / theft / fraudulent"
+        },
+        "credit_card:06": {
+          "terms": [
+            "fee",
+            "late",
+            "fees",
+            "late fee",
+            "late fees",
+            "charged",
+            "balance",
+            "charge"
+          ],
+          "share_of_group": 0.06931956257594167,
+          "top_issue": "Fees or interest",
+          "name": "fee / late / fees"
+        },
+        "credit_card:07": {
+          "terms": [
+            "wells",
+            "fargo",
+            "wells fargo",
+            "balance",
+            "charges",
+            "fraud",
+            "dispute",
+            "claim"
+          ],
+          "share_of_group": 0.02648845686512758,
+          "top_issue": "Problem with a purchase shown on your statement",
+          "name": "wells / fargo / balance"
+        },
+        "credit_card:08": {
+          "terms": [
+            "balance",
+            "promotional",
+            "statement",
+            "charged",
+            "transfer",
+            "charge",
+            "balance transfer",
+            "charges"
+          ],
+          "share_of_group": 0.08031591737545565,
+          "top_issue": "Fees or interest",
+          "name": "balance / promotional / statement"
+        },
+        "credit_card:09": {
+          "terms": [
+            "attached documents",
+            "investigation late",
+            "bureau start",
+            "want bureau",
+            "start investigation",
+            "start",
+            "bureau",
+            "late"
+          ],
+          "share_of_group": 0.01701093560145808,
+          "top_issue": "Problem with a company's investigation into an existing problem",
+          "name": "attached documents / investigation late / bureau start"
+        },
+        "credit_card:10": {
+          "terms": [
+            "act",
+            "debt",
+            "federal",
+            "capital",
+            "fair",
+            "fcra",
+            "violation",
+            "inaccurate"
+          ],
+          "share_of_group": 0.09003645200486027,
+          "top_issue": "Getting a credit card",
+          "name": "act / debt / federal"
+        },
+        "credit_card:11": {
+          "terms": [
+            "dispute",
+            "merchant",
+            "refund",
+            "charge",
+            "transaction",
+            "evidence",
+            "chase",
+            "claim"
+          ],
+          "share_of_group": 0.11889428918590522,
+          "top_issue": "Problem with a purchase shown on your statement",
+          "name": "dispute / merchant / refund"
+        }
+      }
+    },
+    "credit_reporting": {
+      "n_docs_fit": 40000,
+      "n_topics": 12,
+      "n_issues": 15,
+      "nmi_vs_issue": 0.06741764196288916,
+      "ari_vs_issue": 0.016533806651934494,
+      "purity_vs_issue": 0.54105,
+      "baseline_purity_majority_issue": 0.46765,
+      "topics": {
+        "credit_reporting:00": {
+          "terms": [
+            "identity",
+            "theft",
+            "identity theft",
+            "fraudulent",
+            "victim",
+            "block",
+            "victim identity",
+            "items"
+          ],
+          "share_of_group": 0.086475,
+          "top_issue": "Incorrect information on your report",
+          "name": "identity / theft / fraudulent"
+        },
+        "credit_reporting:01": {
+          "terms": [
+            "experian",
+            "debt",
+            "bureaus",
+            "removed",
+            "dispute",
+            "equifax",
+            "score",
+            "transunion"
+          ],
+          "share_of_group": 0.11985,
+          "top_issue": "Incorrect information on your report",
+          "name": "experian / debt / bureaus"
+        },
+        "credit_reporting:02": {
+          "terms": [
+            "section",
+            "violated rights",
+            "states right",
+            "furnish written",
+            "agency furnish",
+            "right privacy",
+            "instructions",
+            "written instructions"
+          ],
+          "share_of_group": 0.0388,
+          "top_issue": "Improper use of your report",
+          "name": "section / violated rights / states right"
+        },
+        "credit_reporting:03": {
+          "terms": [
+            "code",
+            "violation",
+            "banking",
+            "usc",
+            "consent",
+            "written",
+            "fair",
+            "act"
+          ],
+          "share_of_group": 0.07175,
+          "top_issue": "Improper use of your report",
+          "name": "code / violation / banking"
+        },
+        "credit_reporting:04": {
+          "terms": [
+            "section",
+            "person",
+            "section states",
+            "furnish",
+            "privacy",
+            "violated",
+            "rights",
+            "person shall"
+          ],
+          "share_of_group": 0.052225,
+          "top_issue": "Improper use of your report",
+          "name": "section / person / furnish"
+        },
+        "credit_reporting:05": {
+          "terms": [
+            "inquiry",
+            "inquiries",
+            "unauthorized",
+            "date inquiry",
+            "hard",
+            "authorized",
+            "inquiries report",
+            "unauthorized inquiries"
+          ],
+          "share_of_group": 0.060825,
+          "top_issue": "Improper use of your report",
+          "name": "inquiry / inquiries / unauthorized"
+        },
+        "credit_reporting:06": {
+          "terms": [
+            "balance",
+            "opened balance",
+            "balance balance",
+            "owed",
+            "balance owed",
+            "balance number",
+            "original",
+            "creditor"
+          ],
+          "share_of_group": 0.03945,
+          "top_issue": "Incorrect information on your report",
+          "name": "balance / owed / original"
+        },
+        "credit_reporting:07": {
+          "terms": [
+            "fcra",
+            "inaccurate",
+            "dispute",
+            "act",
+            "fair",
+            "debt",
+            "failure",
+            "accuracy"
+          ],
+          "share_of_group": 0.130075,
+          "top_issue": "Incorrect information on your report",
+          "name": "fcra / inaccurate / dispute"
+        },
+        "credit_reporting:08": {
+          "terms": [
+            "late",
+            "update",
+            "update accordingly",
+            "accordingly",
+            "causing creditors",
+            "consumers investigate",
+            "future litigation",
+            "avoid future"
+          ],
+          "share_of_group": 0.049325,
+          "top_issue": "Incorrect information on your report",
+          "name": "late / update / accordingly"
+        },
+        "credit_reporting:09": {
+          "terms": [
+            "items",
+            "proof",
+            "late",
+            "law",
+            "error",
+            "inaccurate",
+            "bureaus",
+            "party"
+          ],
+          "share_of_group": 0.25495,
+          "top_issue": "Incorrect information on your report",
+          "name": "items / proof / late"
+        },
+        "credit_reporting:10": {
+          "terms": [
+            "matter",
+            "action",
+            "unauthorized",
+            "entries",
+            "removal",
+            "writing",
+            "immediate",
+            "inaccurate"
+          ],
+          "share_of_group": 0.07535,
+          "top_issue": "Incorrect information on your report",
+          "name": "matter / action / unauthorized"
+        },
+        "credit_reporting:11": {
+          "terms": [
+            "hard inquiries",
+            "collections",
+            "hard",
+            "aforementioned",
+            "theft fraud",
+            "inquiries",
+            "result identity",
+            "collections hard"
+          ],
+          "share_of_group": 0.020925,
+          "top_issue": "Incorrect information on your report",
+          "name": "hard inquiries / collections / aforementioned"
+        }
+      }
+    },
+    "debt_collection": {
+      "n_docs_fit": 30602,
+      "n_topics": 12,
+      "n_issues": 13,
+      "nmi_vs_issue": 0.11627477380343536,
+      "ari_vs_issue": 0.026826180051215946,
+      "purity_vs_issue": 0.5412718122998497,
+      "baseline_purity_majority_issue": 0.47091693353375597,
+      "topics": {
+        "debt_collection:00": {
+          "terms": [
+            "debt",
+            "usc",
+            "collection",
+            "rights",
+            "inaccurate",
+            "creditor",
+            "original",
+            "section"
+          ],
+          "share_of_group": 0.13025292464544802,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "debt / usc / collection"
+        },
+        "debt_collection:01": {
+          "terms": [
+            "debt",
+            "collection",
+            "validation",
+            "alleged",
+            "fdcpa",
+            "act",
+            "practices",
+            "fair"
+          ],
+          "share_of_group": 0.12930527416508725,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "debt / collection / validation"
+        },
+        "debt_collection:02": {
+          "terms": [
+            "importance removing",
+            "importance",
+            "removing",
+            "understand importance",
+            "ve observed",
+            "removing incorrect",
+            "observed",
+            "understand"
+          ],
+          "share_of_group": 0.02607672701130645,
+          "top_issue": "Written notification about debt",
+          "name": "importance removing / ve observed / understand"
+        },
+        "debt_collection:03": {
+          "terms": [
+            "inaccurate",
+            "fcra",
+            "dispute",
+            "investigation",
+            "act",
+            "fair",
+            "debt",
+            "fair reporting"
+          ],
+          "share_of_group": 0.0905823148813803,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "inaccurate / fcra / dispute"
+        },
+        "debt_collection:04": {
+          "terms": [
+            "debt",
+            "balance",
+            "collection",
+            "service",
+            "collections",
+            "owed",
+            "insurance",
+            "charges"
+          ],
+          "share_of_group": 0.1458074635644729,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "debt / balance / collection"
+        },
+        "debt_collection:05": {
+          "terms": [
+            "falsely reporting",
+            "falsely",
+            "file rights",
+            "reporting research",
+            "fair act",
+            "collector falsely",
+            "investigation report",
+            "number falsely"
+          ],
+          "share_of_group": 0.021305797006731585,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "falsely reporting / file rights / fair act"
+        },
+        "debt_collection:06": {
+          "terms": [
+            "owe",
+            "debt",
+            "owe debt",
+            "owe money",
+            "saying",
+            "dont",
+            "collection",
+            "owed"
+          ],
+          "share_of_group": 0.04355924449382393,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "owe / debt / saying"
+        },
+        "debt_collection:07": {
+          "terms": [
+            "fraudulent",
+            "removed",
+            "remove",
+            "collection",
+            "balance",
+            "debt",
+            "fraud",
+            "creditor"
+          ],
+          "share_of_group": 0.10401280962028625,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "fraudulent / removed / remove"
+        },
+        "debt_collection:08": {
+          "terms": [
+            "debt",
+            "collector",
+            "collection",
+            "debt collector",
+            "collect",
+            "creditor",
+            "original",
+            "validation"
+          ],
+          "share_of_group": 0.1487157702110973,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "debt / collector / collection"
+        },
+        "debt_collection:09": {
+          "terms": [
+            "identity",
+            "theft",
+            "identity theft",
+            "transactions",
+            "fraudulent",
+            "authorize",
+            "transactions report",
+            "victim"
+          ],
+          "share_of_group": 0.06973400431344356,
+          "top_issue": "Attempts to collect debt not owed",
+          "name": "identity / theft / transactions"
+        },
+        "debt_collection:10": {
+          "terms": [
+            "accurate",
+            "usc",
+            "review entries",
+            "believe contain",
+            "entries verified",
+            "contain",
+            "information rights",
+            "accurate report"
+          ],
+          "share_of_group": 0.028070060780341154,
+          "top_issue": "Written notification about debt",
+          "name": "accurate / usc / review entries"
+        },
+        "debt_collection:11": {
+          "terms": [
+            "calling",
+            "times",
+            "stop",
+            "debt",
+            "numbers",
+            "times day",
+            "work",
+            "harassing"
+          ],
+          "share_of_group": 0.06257760930658127,
+          "top_issue": "Communication tactics",
+          "name": "calling / times / stop"
+        }
+      }
+    },
+    "mortgage": {
+      "n_docs_fit": 6797,
+      "n_topics": 12,
+      "n_issues": 11,
+      "nmi_vs_issue": 0.16804878653353092,
+      "ari_vs_issue": 0.07680863594708956,
+      "purity_vs_issue": 0.6466087979991173,
+      "baseline_purity_majority_issue": 0.5209651316757393,
+      "topics": {
+        "mortgage:00": {
+          "terms": [
+            "check",
+            "mortgage",
+            "funds",
+            "mailed",
+            "escrow",
+            "insurance",
+            "refund",
+            "checks"
+          ],
+          "share_of_group": 0.053111666911872885,
+          "top_issue": "Trouble during payment process",
+          "name": "check / mortgage / funds"
+        },
+        "mortgage:01": {
+          "terms": [
+            "mortgage",
+            "principal",
+            "service",
+            "customer",
+            "balance",
+            "servicing",
+            "online",
+            "applied"
+          ],
+          "share_of_group": 0.18655289098131528,
+          "top_issue": "Trouble during payment process",
+          "name": "mortgage / principal / service"
+        },
+        "mortgage:02": {
+          "terms": [
+            "mr",
+            "cooper",
+            "mr cooper",
+            "mortgage",
+            "insurance",
+            "escrow",
+            "nationstar",
+            "modification"
+          ],
+          "share_of_group": 0.043842871855230246,
+          "top_issue": "Trouble during payment process",
+          "name": "mr / cooper / mortgage"
+        },
+        "mortgage:03": {
+          "terms": [
+            "home",
+            "mortgage",
+            "property",
+            "foreclosure",
+            "house",
+            "sale",
+            "court",
+            "attorney"
+          ],
+          "share_of_group": 0.10357510666470501,
+          "top_issue": "Struggling to pay mortgage",
+          "name": "home / mortgage / property"
+        },
+        "mortgage:04": {
+          "terms": [
+            "closing",
+            "rate",
+            "appraisal",
+            "home",
+            "mortgage",
+            "process",
+            "application",
+            "close"
+          ],
+          "share_of_group": 0.10166249816095337,
+          "top_issue": "Applying for a mortgage or refinancing an existing mortgage",
+          "name": "closing / rate / appraisal"
+        },
+        "mortgage:05": {
+          "terms": [
+            "late",
+            "fees",
+            "fee",
+            "late fees",
+            "mortgage",
+            "late fee",
+            "charged",
+            "charge"
+          ],
+          "share_of_group": 0.05914373988524349,
+          "top_issue": "Trouble during payment process",
+          "name": "late / fees / fee"
+        },
+        "mortgage:06": {
+          "terms": [
+            "modification",
+            "forbearance",
+            "mortgage",
+            "application",
+            "covid",
+            "plan",
+            "foreclosure",
+            "assistance"
+          ],
+          "share_of_group": 0.12549654259232015,
+          "top_issue": "Struggling to pay mortgage",
+          "name": "modification / forbearance / mortgage"
+        },
+        "mortgage:07": {
+          "terms": [
+            "mortgage",
+            "servicing",
+            "foreclosure",
+            "loss",
+            "written",
+            "servicer",
+            "failure",
+            "mitigation"
+          ],
+          "share_of_group": 0.09092246579373253,
+          "top_issue": "Trouble during payment process",
+          "name": "mortgage / servicing / foreclosure"
+        },
+        "mortgage:08": {
+          "terms": [
+            "wells",
+            "fargo",
+            "wells fargo",
+            "mortgage",
+            "home",
+            "modification",
+            "foreclosure",
+            "check"
+          ],
+          "share_of_group": 0.04840370751802266,
+          "top_issue": "Trouble during payment process",
+          "name": "wells / fargo / mortgage"
+        },
+        "mortgage:09": {
+          "terms": [
+            "insurance",
+            "policy",
+            "coverage",
+            "escrow",
+            "mortgage",
+            "insurance policy",
+            "flood",
+            "placed"
+          ],
+          "share_of_group": 0.06120347212005296,
+          "top_issue": "Trouble during payment process",
+          "name": "insurance / policy / coverage"
+        },
+        "mortgage:10": {
+          "terms": [
+            "escrow",
+            "taxes",
+            "tax",
+            "mortgage",
+            "property",
+            "analysis",
+            "property taxes",
+            "shortage"
+          ],
+          "share_of_group": 0.09813152861556569,
+          "top_issue": "Trouble during payment process",
+          "name": "escrow / taxes / tax"
+        },
+        "mortgage:11": {
+          "terms": [
+            "pmi",
+            "value",
+            "appraisal",
+            "removal",
+            "mortgage",
+            "removed",
+            "remove pmi",
+            "pmi removal"
+          ],
+          "share_of_group": 0.02795350890098573,
+          "top_issue": "Trouble during payment process",
+          "name": "pmi / value / appraisal"
+        }
+      }
+    },
+    "payments": {
+      "n_docs_fit": 11757,
+      "n_topics": 12,
+      "n_issues": 22,
+      "nmi_vs_issue": 0.26525966549510754,
+      "ari_vs_issue": 0.2745973702623478,
+      "purity_vs_issue": 0.5665560942417284,
+      "baseline_purity_majority_issue": 0.4556434464574296,
+      "topics": {
+        "payments:00": {
+          "terms": [
+            "unfair",
+            "act",
+            "resolution",
+            "cash app",
+            "cash",
+            "app",
+            "unprotected",
+            "platform leaving"
+          ],
+          "share_of_group": 0.23560432083014374,
+          "top_issue": "Other transaction problem",
+          "name": "unfair / act / resolution"
+        },
+        "payments:01": {
+          "terms": [
+            "zelle",
+            "concerns",
+            "cfpb",
+            "consumers",
+            "lawsuit",
+            "discrepancies",
+            "issues platform",
+            "offenders"
+          ],
+          "share_of_group": 0.12503189589180913,
+          "top_issue": "Other transaction problem",
+          "name": "zelle / concerns / cfpb"
+        },
+        "payments:02": {
+          "terms": [
+            "funds",
+            "transaction",
+            "unauthorized",
+            "transactions",
+            "app",
+            "cash",
+            "fraud",
+            "investigation"
+          ],
+          "share_of_group": 0.07620991749595986,
+          "top_issue": "Fraud or scam",
+          "name": "funds / transaction / unauthorized"
+        },
+        "payments:03": {
+          "terms": [
+            "person",
+            "zelle",
+            "refund",
+            "cashapp",
+            "transfer",
+            "transaction",
+            "tried",
+            "went"
+          ],
+          "share_of_group": 0.09611295398486008,
+          "top_issue": "Fraud or scam",
+          "name": "person / zelle / refund"
+        },
+        "payments:04": {
+          "terms": [
+            "gift",
+            "cards",
+            "american express",
+            "american",
+            "amex",
+            "declined",
+            "online",
+            "tried"
+          ],
+          "share_of_group": 0.036148677383686316,
+          "top_issue": "Trouble using the card",
+          "name": "gift / cards / american express"
+        },
+        "payments:05": {
+          "terms": [
+            "cash",
+            "app",
+            "cash app",
+            "transaction",
+            "refund",
+            "support",
+            "transactions",
+            "funds"
+          ],
+          "share_of_group": 0.055966658161095514,
+          "top_issue": "Unauthorized transactions or other transaction problem",
+          "name": "cash / app / transaction"
+        },
+        "payments:06": {
+          "terms": [
+            "paypal",
+            "transaction",
+            "funds",
+            "refund",
+            "case",
+            "seller",
+            "balance",
+            "business"
+          ],
+          "share_of_group": 0.07042612911457004,
+          "top_issue": "Managing, opening, or closing your mobile wallet account",
+          "name": "paypal / transaction / funds"
+        },
+        "payments:07": {
+          "terms": [
+            "check",
+            "funds",
+            "transaction",
+            "transfer",
+            "fraud",
+            "cashapp",
+            "claim",
+            "refund"
+          ],
+          "share_of_group": 0.18244450114825211,
+          "top_issue": "Fraud or scam",
+          "name": "check / funds / transaction"
+        },
+        "payments:08": {
+          "terms": [
+            "coinbase",
+            "wallet",
+            "crypto",
+            "support",
+            "funds",
+            "access",
+            "assets",
+            "com"
+          ],
+          "share_of_group": 0.03478778599982989,
+          "top_issue": "Other transaction problem",
+          "name": "coinbase / wallet / crypto"
+        },
+        "payments:09": {
+          "terms": [
+            "wire",
+            "chase",
+            "wire transfer",
+            "transfer",
+            "funds",
+            "fraud",
+            "citibank",
+            "transaction"
+          ],
+          "share_of_group": 0.04227268861104023,
+          "top_issue": "Fraud or scam",
+          "name": "wire / chase / transfer"
+        },
+        "payments:10": {
+          "terms": [
+            "venmo",
+            "funds",
+            "transaction",
+            "suspended",
+            "frozen",
+            "transfer",
+            "id",
+            "money venmo"
+          ],
+          "share_of_group": 0.020838649315301522,
+          "top_issue": "Trouble accessing funds in your mobile or digital wallet",
+          "name": "venmo / funds / transaction"
+        },
+        "payments:11": {
+          "terms": [
+            "wells",
+            "fargo",
+            "wells fargo",
+            "wire",
+            "fraud",
+            "transfer",
+            "claim",
+            "funds"
+          ],
+          "share_of_group": 0.02415582206345156,
+          "top_issue": "Fraud or scam",
+          "name": "wells / fargo / wire"
+        }
+      }
+    },
+    "personal_loan": {
+      "n_docs_fit": 2558,
+      "n_topics": 5,
+      "n_issues": 32,
+      "nmi_vs_issue": 0.11269050085506632,
+      "ari_vs_issue": 0.06872029507475676,
+      "purity_vs_issue": 0.3033620015637217,
+      "baseline_purity_majority_issue": 0.2541047693510555,
+      "topics": {
+        "personal_loan:00": {
+          "terms": [
+            "lending",
+            "practices",
+            "balance",
+            "agreement",
+            "contract",
+            "terms",
+            "requesting",
+            "finance"
+          ],
+          "share_of_group": 0.1493354182955434,
+          "top_issue": "Charged fees or interest you didn't expect",
+          "name": "lending / practices / balance"
+        },
+        "personal_loan:01": {
+          "terms": [
+            "check",
+            "applied",
+            "times",
+            "personal",
+            "funds",
+            "application",
+            "customer",
+            "service"
+          ],
+          "share_of_group": 0.33620015637216577,
+          "top_issue": "Problem when making payments",
+          "name": "check / applied / times"
+        },
+        "personal_loan:02": {
+          "terms": [
+            "balance",
+            "car",
+            "rate",
+            "paying",
+            "fees",
+            "took",
+            "charged",
+            "late"
+          ],
+          "share_of_group": 0.3014073494917905,
+          "top_issue": "Charged fees or interest you didn't expect",
+          "name": "balance / car / rate"
+        },
+        "personal_loan:03": {
+          "terms": [
+            "affirm",
+            "merchant",
+            "dispute",
+            "refund",
+            "order",
+            "purchase",
+            "klarna",
+            "item"
+          ],
+          "share_of_group": 0.07544956997654417,
+          "top_issue": "Problem when making payments",
+          "name": "affirm / merchant / dispute"
+        },
+        "personal_loan:04": {
+          "terms": [
+            "debt",
+            "creditor",
+            "act",
+            "fcra",
+            "late",
+            "inaccurate",
+            "usc",
+            "section"
+          ],
+          "share_of_group": 0.1376075058639562,
+          "top_issue": "Incorrect information on your report",
+          "name": "debt / creditor / act"
+        }
+      }
+    },
+    "student_loan": {
+      "n_docs_fit": 3522,
+      "n_topics": 7,
+      "n_issues": 12,
+      "nmi_vs_issue": 0.12616016757847215,
+      "ari_vs_issue": 0.0476036011176003,
+      "purity_vs_issue": 0.673480976717774,
+      "baseline_purity_majority_issue": 0.673480976717774,
+      "topics": {
+        "student_loan:00": {
+          "terms": [
+            "navient",
+            "loans",
+            "school",
+            "private",
+            "student",
+            "students",
+            "sallie",
+            "mae"
+          ],
+          "share_of_group": 0.18710959681998865,
+          "top_issue": "Dealing with your lender or servicer",
+          "name": "navient / loans / school"
+        },
+        "student_loan:01": {
+          "terms": [
+            "debt",
+            "student",
+            "federal",
+            "late",
+            "dispute",
+            "inaccurate",
+            "fcra",
+            "loans"
+          ],
+          "share_of_group": 0.14735945485519591,
+          "top_issue": "Dealing with your lender or servicer",
+          "name": "debt / student / federal"
+        },
+        "student_loan:02": {
+          "terms": [
+            "loans",
+            "student",
+            "mohela",
+            "balance",
+            "nelnet",
+            "times",
+            "website",
+            "student loans"
+          ],
+          "share_of_group": 0.3197047132311187,
+          "top_issue": "Dealing with your lender or servicer",
+          "name": "loans / student / mohela"
+        },
+        "student_loan:03": {
+          "terms": [
+            "refund",
+            "mohela",
+            "check",
+            "loans",
+            "balance",
+            "student",
+            "treasury",
+            "department"
+          ],
+          "share_of_group": 0.06700738216922203,
+          "top_issue": "Dealing with your lender or servicer",
+          "name": "refund / mohela / check"
+        },
+        "student_loan:04": {
+          "terms": [
+            "pslf",
+            "mohela",
+            "forgiveness",
+            "qualifying",
+            "count",
+            "employment",
+            "loans",
+            "submitted"
+          ],
+          "share_of_group": 0.09880749574105621,
+          "top_issue": "Dealing with your lender or servicer",
+          "name": "pslf / mohela / forgiveness"
+        },
+        "student_loan:05": {
+          "terms": [
+            "plan",
+            "forbearance",
+            "mohela",
+            "repayment",
+            "save",
+            "application",
+            "idr",
+            "income"
+          ],
+          "share_of_group": 0.12237365133446905,
+          "top_issue": "Dealing with your lender or servicer",
+          "name": "plan / forbearance / mohela"
+        },
+        "student_loan:06": {
+          "terms": [
+            "data",
+            "privacy",
+            "personal",
+            "access",
+            "breach",
+            "ferpa",
+            "records",
+            "unauthorized"
+          ],
+          "share_of_group": 0.057637705848949464,
+          "top_issue": "Dealing with your lender or servicer",
+          "name": "data / privacy / personal"
+        }
+      }
+    },
+    "vehicle_loan": {
+      "n_docs_fit": 4021,
+      "n_topics": 8,
+      "n_issues": 12,
+      "nmi_vs_issue": 0.10214622779616786,
+      "ari_vs_issue": 0.04799058258563561,
+      "purity_vs_issue": 0.3797562795324546,
+      "baseline_purity_majority_issue": 0.31584183039045016,
+      "topics": {
+        "vehicle_loan:00": {
+          "terms": [
+            "car",
+            "vehicle",
+            "insurance",
+            "dealership",
+            "went",
+            "work",
+            "sold",
+            "paying"
+          ],
+          "share_of_group": 0.20019895548371053,
+          "top_issue": "Managing the loan or lease",
+          "name": "car / vehicle / insurance"
+        },
+        "vehicle_loan:01": {
+          "terms": [
+            "check",
+            "vehicle",
+            "car",
+            "ally",
+            "payoff",
+            "lease",
+            "customer",
+            "representative"
+          ],
+          "share_of_group": 0.18676946033325043,
+          "top_issue": "Managing the loan or lease",
+          "name": "check / vehicle / car"
+        },
+        "vehicle_loan:02": {
+          "terms": [
+            "vehicle",
+            "contract",
+            "repossession",
+            "practices",
+            "dealership",
+            "failure",
+            "matter",
+            "including"
+          ],
+          "share_of_group": 0.14623228052723203,
+          "top_issue": "Managing the loan or lease",
+          "name": "vehicle / contract / repossession"
+        },
+        "vehicle_loan:03": {
+          "terms": [
+            "inaccurate",
+            "fcra",
+            "fair",
+            "act",
+            "balance",
+            "fair reporting",
+            "reporting act",
+            "repossession"
+          ],
+          "share_of_group": 0.0795821934842079,
+          "top_issue": "Repossession",
+          "name": "inaccurate / fcra / fair"
+        },
+        "vehicle_loan:04": {
+          "terms": [
+            "title",
+            "lien",
+            "release",
+            "vehicle",
+            "lien release",
+            "dmv",
+            "car",
+            "registration"
+          ],
+          "share_of_group": 0.06988311365332008,
+          "top_issue": "Problems at the end of the loan or lease",
+          "name": "title / lien / release"
+        },
+        "vehicle_loan:05": {
+          "terms": [
+            "finance",
+            "contract",
+            "usc",
+            "debt",
+            "vehicle",
+            "charge",
+            "notice",
+            "transaction"
+          ],
+          "share_of_group": 0.21387714498880875,
+          "top_issue": "Getting a loan or lease",
+          "name": "finance / contract / usc"
+        },
+        "vehicle_loan:06": {
+          "terms": [
+            "late",
+            "fees",
+            "late fees",
+            "past",
+            "fee",
+            "balance",
+            "late fee",
+            "auto"
+          ],
+          "share_of_group": 0.07212136284506342,
+          "top_issue": "Managing the loan or lease",
+          "name": "late / fees / past"
+        },
+        "vehicle_loan:07": {
+          "terms": [
+            "wells",
+            "fargo",
+            "wells fargo",
+            "car",
+            "auto",
+            "fargo auto",
+            "vehicle",
+            "fees"
+          ],
+          "share_of_group": 0.031335488684406866,
+          "top_issue": "Managing the loan or lease",
+          "name": "wells / fargo / car"
+        }
+      }
+    }
+  }
+}

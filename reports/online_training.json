@@ -1,0 +1,5 @@
+{
+  "train_rows_processed": 2637056,
+  "validation_rows": 1152554,
+  "val_macro_f1": 0.7073781109161386
+}

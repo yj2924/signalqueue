@@ -1,0 +1,492 @@
+{
+  "n_complaints": 15460423,
+  "n_with_narrative": 3119981,
+  "narrative_share": 0.20180437495144862,
+  "unique_companies_hll": 6265,
+  "unique_companies_exact": 6278,
+  "unique_zip_codes_hll": 31498,
+  "hll_relative_standard_error": 0.008125,
+  "duplicate_narratives": 1186962,
+  "missing_proportion": {
+    "complaint_id": 0.0,
+    "date_received": 0.0,
+    "product_group": 0.0,
+    "company": 0.0,
+    "state": 0.0017725905688350183,
+    "zip_code": 0.0001574342435520684,
+    "submitted_via": 0.0,
+    "company_response": 1.2936256659989187e-06,
+    "timely_response": 0.0,
+    "has_narrative": 0.0,
+    "narrative": 0.7981956250485513,
+    "tags": 0.9651047063848124
+  },
+  "by_product_group": {
+    "credit_reporting": 13447718,
+    "debt_collection": 845101,
+    "credit_card": 348541,
+    "bank_account": 304642,
+    "payments": 182351,
+    "mortgage": 131901,
+    "vehicle_loan": 77858,
+    "student_loan": 71499,
+    "personal_loan": 50812
+  },
+  "monthly": {
+    "2021-05": {
+      "n": 41312,
+      "with_narrative": 16321
+    },
+    "2021-06": {
+      "n": 45732,
+      "with_narrative": 17374
+    },
+    "2021-07": {
+      "n": 45075,
+      "with_narrative": 18406
+    },
+    "2021-08": {
+      "n": 42584,
+      "with_narrative": 16926
+    },
+    "2021-09": {
+      "n": 40371,
+      "with_narrative": 16588
+    },
+    "2021-10": {
+      "n": 39295,
+      "with_narrative": 16708
+    },
+    "2021-11": {
+      "n": 39069,
+      "with_narrative": 16969
+    },
+    "2021-12": {
+      "n": 45927,
+      "with_narrative": 18177
+    },
+    "2022-01": {
+      "n": 53229,
+      "with_narrative": 19547
+    },
+    "2022-02": {
+      "n": 53185,
+      "with_narrative": 21486
+    },
+    "2022-03": {
+      "n": 61896,
+      "with_narrative": 24261
+    },
+    "2022-04": {
+      "n": 72243,
+      "with_narrative": 30346
+    },
+    "2022-05": {
+      "n": 60376,
+      "with_narrative": 24790
+    },
+    "2022-06": {
+      "n": 61869,
+      "with_narrative": 26607
+    },
+    "2022-07": {
+      "n": 64438,
+      "with_narrative": 29107
+    },
+    "2022-08": {
+      "n": 69257,
+      "with_narrative": 32055
+    },
+    "2022-09": {
+      "n": 65777,
+      "with_narrative": 29786
+    },
+    "2022-10": {
+      "n": 75791,
+      "with_narrative": 32592
+    },
+    "2022-11": {
+      "n": 77038,
+      "with_narrative": 31533
+    },
+    "2022-12": {
+      "n": 85146,
+      "with_narrative": 35163
+    },
+    "2023-01": {
+      "n": 93933,
+      "with_narrative": 39586
+    },
+    "2023-02": {
+      "n": 86539,
+      "with_narrative": 35023
+    },
+    "2023-03": {
+      "n": 110635,
+      "with_narrative": 41060
+    },
+    "2023-04": {
+      "n": 97084,
+      "with_narrative": 36594
+    },
+    "2023-05": {
+      "n": 106211,
+      "with_narrative": 41134
+    },
+    "2023-06": {
+      "n": 104425,
+      "with_narrative": 41320
+    },
+    "2023-07": {
+      "n": 106773,
+      "with_narrative": 40771
+    },
+    "2023-08": {
+      "n": 119711,
+      "with_narrative": 46311
+    },
+    "2023-09": {
+      "n": 112887,
+      "with_narrative": 42517
+    },
+    "2023-10": {
+      "n": 117420,
+      "with_narrative": 43349
+    },
+    "2023-11": {
+      "n": 113365,
+      "with_narrative": 38894
+    },
+    "2023-12": {
+      "n": 123066,
+      "with_narrative": 40851
+    },
+    "2024-01": {
+      "n": 143365,
+      "with_narrative": 43920
+    },
+    "2024-02": {
+      "n": 157614,
+      "with_narrative": 48111
+    },
+    "2024-03": {
+      "n": 177815,
+      "with_narrative": 61162
+    },
+    "2024-04": {
+      "n": 191120,
+      "with_narrative": 63970
+    },
+    "2024-05": {
+      "n": 211961,
+      "with_narrative": 71313
+    },
+    "2024-06": {
+      "n": 204168,
+      "with_narrative": 68200
+    },
+    "2024-07": {
+      "n": 232654,
+      "with_narrative": 72849
+    },
+    "2024-08": {
+      "n": 263816,
+      "with_narrative": 75894
+    },
+    "2024-09": {
+      "n": 264821,
+      "with_narrative": 74366
+    },
+    "2024-10": {
+      "n": 295877,
+      "with_narrative": 79684
+    },
+    "2024-11": {
+      "n": 287077,
+      "with_narrative": 73591
+    },
+    "2024-12": {
+      "n": 303981,
+      "with_narrative": 81325
+    },
+    "2025-01": {
+      "n": 475783,
+      "with_narrative": 172937
+    },
+    "2025-02": {
+      "n": 335236,
+      "with_narrative": 92468
+    },
+    "2025-03": {
+      "n": 396973,
+      "with_narrative": 105164
+    },
+    "2025-04": {
+      "n": 406100,
+      "with_narrative": 104983
+    },
+    "2025-05": {
+      "n": 415182,
+      "with_narrative": 106947
+    },
+    "2025-06": {
+      "n": 412161,
+      "with_narrative": 112685
+    },
+    "2025-07": {
+      "n": 473191,
+      "with_narrative": 125539
+    },
+    "2025-08": {
+      "n": 495570,
+      "with_narrative": 108865
+    },
+    "2025-09": {
+      "n": 503850,
+      "with_narrative": 81660
+    },
+    "2025-10": {
+      "n": 519786,
+      "with_narrative": 76161
+    },
+    "2025-11": {
+      "n": 496658,
+      "with_narrative": 78131
+    },
+    "2025-12": {
+      "n": 512474,
+      "with_narrative": 56510
+    },
+    "2026-01": {
+      "n": 541263,
+      "with_narrative": 22227
+    },
+    "2026-02": {
+      "n": 497120,
+      "with_narrative": 12124
+    },
+    "2026-03": {
+      "n": 614945,
+      "with_narrative": 21640
+    },
+    "2026-04": {
+      "n": 618293,
+      "with_narrative": 21052
+    },
+    "2026-05": {
+      "n": 619940,
+      "with_narrative": 17528
+    },
+    "2026-06": {
+      "n": 620794,
+      "with_narrative": 16820
+    },
+    "2026-07": {
+      "n": 672036,
+      "with_narrative": 10002
+    },
+    "2026-08": {
+      "n": 667140,
+      "with_narrative": 1
+    }
+  },
+  "top_states": {
+    "TX": 2218731,
+    "FL": 2173754,
+    "CA": 1470244,
+    "GA": 1177400,
+    "NY": 876783,
+    "IL": 672165,
+    "PA": 605462,
+    "NC": 539157,
+    "NJ": 485859,
+    "AL": 392153
+  },
+  "submitted_via": {
+    "Web": 15255919,
+    "Phone": 106540,
+    "Referral": 67229,
+    "Postal mail": 30641,
+    "Fax": 93,
+    "Email": 1
+  },
+  "tags": {
+    "None": 14920927,
+    "Servicemember": 370682,
+    "Older American": 132101,
+    "Older American, Servicemember": 36713
+  },
+  "top_companies": {
+    "TRANSUNION INTERMEDIATE HOLDINGS, INC.": 4550973,
+    "EQUIFAX, INC.": 4396634,
+    "Experian Information Solutions Inc.": 3991596,
+    "CAPITAL ONE FINANCIAL CORPORATION": 117664,
+    "JPMORGAN CHASE & CO.": 96977,
+    "WELLS FARGO & COMPANY": 88541,
+    "BANK OF AMERICA, NATIONAL ASSOCIATION": 85110,
+    "CITIBANK, N.A.": 75385,
+    "Block, Inc.": 67935,
+    "Resurgent Capital Services L.P.": 63056,
+    "LEXISNEXIS": 62052,
+    "CBC Companies, Inc.": 57303,
+    "SYNCHRONY FINANCIAL": 51765,
+    "ENCORE CAPITAL GROUP INC.": 51129,
+    "Portfolio Recovery Associates, LLC": 48722
+  },
+  "top10_company_share": 0.8753881442959226,
+  "companies_with_1_complaint": 1370,
+  "company_response_by_group": {
+    "bank_account": {
+      "Closed with explanation": 242947,
+      "Closed with monetary relief": 40563,
+      "Closed with non-monetary relief": 17113,
+      "Untimely response": 232,
+      "In progress": 3787
+    },
+    "credit_card": {
+      "Closed with explanation": 230689,
+      "Closed with monetary relief": 50905,
+      "Closed with non-monetary relief": 62980,
+      "Untimely response": 324,
+      "In progress": 3643
+    },
+    "credit_reporting": {
+      "Closed with non-monetary relief": 5427178,
+      "Closed with explanation": 7551358,
+      "Closed with monetary relief": 3907,
+      "Untimely response": 6670,
+      "In progress": 458589,
+      "NA": 16
+    },
+    "debt_collection": {
+      "Closed with explanation": 636808,
+      "Closed with non-monetary relief": 189864,
+      "Untimely response": 10238,
+      "Closed with monetary relief": 2532,
+      "In progress": 5656,
+      "NA": 3
+    },
+    "mortgage": {
+      "Closed with explanation": 122742,
+      "Closed with monetary relief": 2987,
+      "Untimely response": 684,
+      "Closed with non-monetary relief": 4035,
+      "In progress": 1452,
+      "NA": 1
+    },
+    "payments": {
+      "Closed with explanation": 161406,
+      "Closed with monetary relief": 12819,
+      "Closed with non-monetary relief": 6679,
+      "Untimely response": 458,
+      "In progress": 989
+    },
+    "personal_loan": {
+      "Closed with explanation": 45768,
+      "Closed with non-monetary relief": 2057,
+      "Closed with monetary relief": 1893,
+      "Untimely response": 592,
+      "In progress": 502
+    },
+    "student_loan": {
+      "Closed with explanation": 59894,
+      "Untimely response": 7495,
+      "Closed with non-monetary relief": 2476,
+      "Closed with monetary relief": 541,
+      "In progress": 1093
+    },
+    "vehicle_loan": {
+      "Closed with explanation": 70190,
+      "Closed with non-monetary relief": 4803,
+      "Closed with monetary relief": 1848,
+      "Untimely response": 352,
+      "In progress": 665
+    }
+  },
+  "cramers_v_group_response": 0.18919705888470179,
+  "timely_rate_by_group_ci95": {
+    "bank_account": [
+      0.9910320966905417,
+      0.9906910765432388,
+      0.9913607329569898
+    ],
+    "credit_card": [
+      0.9923423643129503,
+      0.9920474827121022,
+      0.992626392891742
+    ],
+    "credit_reporting": [
+      0.9988099839690273,
+      0.9987914141389609,
+      0.9988282688097911
+    ],
+    "debt_collection": [
+      0.970488734482624,
+      0.970125769987871,
+      0.9708474215683894
+    ],
+    "mortgage": [
+      0.9828659373317867,
+      0.9821514026822024,
+      0.9835523459814101
+    ],
+    "payments": [
+      0.9797423649993694,
+      0.979085561551522,
+      0.98037895534782
+    ],
+    "personal_loan": [
+      0.9573329134850035,
+      0.9555407458991113,
+      0.9590559337315966
+    ],
+    "student_loan": [
+      0.8221233863410677,
+      0.8193030311767986,
+      0.8249091283578514
+    ],
+    "vehicle_loan": [
+      0.9836625651827686,
+      0.9827479338464354,
+      0.9845294699800881
+    ]
+  },
+  "narrative_length_words": {
+    "bins": [
+      0,
+      25,
+      50,
+      100,
+      200,
+      400,
+      800,
+      1600,
+      3200,
+      1000000000
+    ],
+    "counts": [
+      177702,
+      418078,
+      750017,
+      932317,
+      592195,
+      195654,
+      43883,
+      8604,
+      1531
+    ],
+    "approx_median_upper_bound": 200,
+    "approx_p90_upper_bound": 400
+  },
+  "cardinality_benchmark_company": {
+    "n_values": 15460423,
+    "exact": 6278,
+    "hll_estimate": 6265,
+    "relative_error": 0.002142663212944299,
+    "hll_expected_se": 0.008125,
+    "seconds_exact": 0.5800070190000497,
+    "seconds_hll": 13.808413197999926,
+    "hll_memory_bytes": 16384,
+    "exact_set_memory_bytes_approx": 466441
+  }
+}

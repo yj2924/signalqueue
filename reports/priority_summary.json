@@ -1,0 +1,98 @@
+{
+  "window": [
+    "2025-09-15",
+    "2025-12-07"
+  ],
+  "themes_in_window": 92,
+  "themes_ranked": 90,
+  "actions": {
+    "monitor": 64,
+    "roadmap candidate": 18,
+    "investigate now": 8,
+    "not ranked (too few complaints)": 2
+  },
+  "concentrated_themes": 17,
+  "templated_themes": 15,
+  "top10": [
+    {
+      "theme": "payments:02",
+      "product_group": "payments",
+      "n": 1158,
+      "priority": 82.6,
+      "action": "investigate now",
+      "owner": "Risk & fraud operations"
+    },
+    {
+      "theme": "bank_account:03",
+      "product_group": "bank_account",
+      "n": 1605,
+      "priority": 79.6,
+      "action": "roadmap candidate",
+      "owner": "Risk & fraud operations"
+    },
+    {
+      "theme": "vehicle_loan:02",
+      "product_group": "vehicle_loan",
+      "n": 856,
+      "priority": 78.3,
+      "action": "investigate now",
+      "owner": "Servicing & collections policy"
+    },
+    {
+      "theme": "bank_account:00",
+      "product_group": "bank_account",
+      "n": 1482,
+      "priority": 74.7,
+      "action": "roadmap candidate",
+      "owner": "Risk & fraud operations"
+    },
+    {
+      "theme": "mortgage:07",
+      "product_group": "mortgage",
+      "n": 909,
+      "priority": 73.9,
+      "action": "roadmap candidate",
+      "owner": "Servicing & collections policy"
+    },
+    {
+      "theme": "credit_reporting:03",
+      "product_group": "credit_reporting",
+      "n": 13042,
+      "priority": 72.9,
+      "action": "roadmap candidate",
+      "owner": "Risk & fraud operations"
+    },
+    {
+      "theme": "credit_reporting:06",
+      "product_group": "credit_reporting",
+      "n": 9447,
+      "priority": 70.5,
+      "action": "investigate now",
+      "owner": "Risk & fraud operations"
+    },
+    {
+      "theme": "credit_reporting:00",
+      "product_group": "credit_reporting",
+      "n": 10947,
+      "priority": 70.4,
+      "action": "roadmap candidate",
+      "owner": "Risk & fraud operations"
+    },
+    {
+      "theme": "credit_card:01",
+      "product_group": "credit_card",
+      "n": 834,
+      "priority": 70.3,
+      "action": "roadmap candidate",
+      "owner": "Risk & fraud operations"
+    },
+    {
+      "theme": "bank_account:06",
+      "product_group": "bank_account",
+      "n": 640,
+      "priority": 69.6,
+      "action": "roadmap candidate",
+      "owner": "Risk & fraud operations"
+    }
+  ]
+}

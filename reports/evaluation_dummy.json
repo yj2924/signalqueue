@@ -1,0 +1,185 @@
+{
+  "model": "dummy",
+  "n_test": 64459,
+  "test_period": [
+    "2025-07-01",
+    "2026-07-29"
+  ],
+  "macro_f1": 0.0850393667272145,
+  "macro_f1_ci95_company_bootstrap": [
+    0.02085162503955708,
+    0.09799275747095043
+  ],
+  "weighted_f1": 0.47444153867069505,
+  "accuracy": 0.6198979196078127,
+  "per_class": {
+    "bank_account": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4285.0
+    },
+    "credit_card": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4214.0
+    },
+    "credit_reporting": {
+      "precision": 0.6198979196078127,
+      "recall": 1.0,
+      "f1-score": 0.7653543005449305,
+      "support": 39958.0
+    },
+    "debt_collection": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9309.0
+    },
+    "mortgage": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1502.0
+    },
+    "payments": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2449.0
+    },
+    "personal_loan": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 784.0
+    },
+    "student_loan": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 764.0
+    },
+    "vehicle_loan": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1194.0
+    }
+  },
+  "labels": [
+    "bank_account",
+    "credit_card",
+    "credit_reporting",
+    "debt_collection",
+    "mortgage",
+    "payments",
+    "personal_loan",
+    "student_loan",
+    "vehicle_loan"
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      4285,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4214,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      39958,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      9309,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1502,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2449,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      784,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      764,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1194,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "predict_seconds": 0.0006076439999560534,
+  "predict_ms_per_complaint": 9.426829456802827e-06
+}
