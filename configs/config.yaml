@@ -1,0 +1,104 @@
+project:
+  name: signalqueue
+  random_seed: 42
+
+data:
+  # Local folder or s3:// prefix holding the CFPB narrative archive exports (.zip / .csv)
+  raw_path: data/raw
+  processed_path: data/processed/complaints
+  sample_path: data/samples/complaints_sample.parquet
+  # The CFPB stopped publishing narratives in August 2026; the public complaints.csv.zip no
+  # longer has a narrative column. Narratives are in the FOIA "Narratives Archive" exports.
+  source_url: https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/
+  # Exports 3-21 cover May 2021 - August 2026 (about 1.1 GB zipped); see scripts/download_data.sh
+  chunksize: 250000
+  # complaints received from this date on (first day of export 3)
+  start_date: "2021-05-01"
+  # share of narrative complaints kept in the modelling sample (hash on complaint_id)
+  sample_fraction: 0.10
+
+labels:
+  # target of the classifier: consolidated product family (see preprocess.PRODUCT_MAP)
+  target: product_group
+  min_class_share: 0.005
+
+split:
+  # temporal: train < validation_start <= validation < test_start <= test
+  mode: temporal
+  validation_start: "2024-07-01"
+  test_start: "2025-07-01"
+  # company-level hash split (alternative), shares for train / validation / test
+  hash_key: company
+  train: 0.80
+  validation: 0.10
+
+tfidf:
+  max_features: 100000
+  min_df: 5
+  max_df: 0.95
+  ngram_range: [1, 2]
+  sublinear_tf: true
+
+naive_bayes:
+  alpha: 0.1
+
+logistic_regression:
+  C: 4.0
+  max_iter: 1000
+  class_weight: balanced
+
+online:
+  n_features: 1048576
+  alpha: 0.000005
+  batch_size: 100000
+  epochs: 2
+
+lightgbm:
+  svd_components: 200
+  n_estimators: 400
+  learning_rate: 0.05
+  num_leaves: 63
+  class_weight: balanced
+
+transformer:
+  model_name: distilbert-base-uncased
+  max_length: 256
+  batch_size: 32
+  epochs: 2
+  learning_rate: 0.00002
+
+topics:
+  # complaint themes inside each product group: TF-IDF -> SVD -> k-means
+  n_topics_per_group: 12
+  svd_components: 100
+  max_docs_per_group: 40000
+  min_docs_per_group: 200
+  top_terms: 8
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+
+spikes:
+  # weekly counts per (product_group, topic, company); robust z = (x - median) / (1.4826 * MAD)
+  baseline_weeks: 12
+  z_threshold: 3.5
+  min_weekly_count: 10
+
+priority:
+  min_complaints: 30
+  lookback_weeks: 12
+  company_concentration_flag: 0.6
+  # flag a theme when more than this share of its narratives repeat word for word (3+ times)
+  template_flag: 0.5
+  weights:
+    volume: 0.30
+    growth: 0.25
+    severity: 0.30
+    response: 0.15
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: signalqueue
+
+paths:
+  models: models
+  reports: reports
+  figures: reports/figures

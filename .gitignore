@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large datasets live in S3, never in Git)
+data/raw/*
+data/processed/*
+data/samples/*
+data/tmp/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/samples/.gitkeep
+*.parquet
+*.zip
+*.csv.gz
+
+# Models and experiment tracking
+models/*
+!models/.gitkeep
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Reports and figures ARE committed: they are the product output and are built from
+# public-domain CFPB data. Large intermediate files stay out.
+reports/*.parquet
+
+# Credentials and local settings
+.env
+.aws/
+*.pem
+.DS_Store
